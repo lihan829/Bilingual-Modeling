@@ -1,0 +1,22 @@
+g b	2	[-round,+dor][-cor,-delrel];[-cont,-cor][-cor,-delrel]
+w p	4	[+voice][-voice,-cor];[-cons][-voice];[-trill,+voice][-voice];[-labdent,+lab][-voice,-cor]
+p t͡ʂ	0	
+b v	1	[+lab][+labdent]
+b n	1	[-delrel,+lab][+nasal]
+b g	3	[+voice,-cont][+cons,+dor];[-cont,-cor][-cor,-delrel];[-cont,+lab][+voice,-delrel]
+k t͡ʂ	0	
+p n	2	[-voice,+lab][+nasal];[-delrel,+lab][+nasal]
+d r	0	
+f l	0	
+g v	0	
+k l	0	
+l n	0	
+m l	0	
+p l	0	
+p s	0	
+p t	0	
+s t	0	
+t r	0	
+v n	0	
+z d	0	
+p r	0

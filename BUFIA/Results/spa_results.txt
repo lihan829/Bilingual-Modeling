@@ -1,0 +1,22 @@
+g b	1	[-syllabic][-sonorant]
+w p	0	
+p t͡ʃ	0	
+b v	0	
+b n	1	[+nasal]
+b g	1	[-syllabic][-sonorant]
+k t͡ʃ	0	
+p n	1	[+nasal]
+d r	0	
+f l	0	
+g v	0	
+k l	0	
+l n	1	[+nasal]
+m l	1	[+nasal]
+p l	0	
+p s	2	[+strident];[-syllabic][-sonorant]
+p t	1	[-syllabic][-sonorant]
+s t	2	[+strident];[-syllabic][-sonorant]
+t r	0	
+v n	1	[+nasal]
+z d	0	
+p r	0

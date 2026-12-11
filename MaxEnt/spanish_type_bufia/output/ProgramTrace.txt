@@ -1,0 +1,1273 @@
+
+Reading the feature tiers ...
+[word_boundary, sonorant, continuant, lateral, nasal, labial, coronal, anterior, dorsal, low, back, voice, strident, syllabic]
+done
+
+Reading the phonemes ...
+0	#	[+word_boundary,0sonorant,0continuant,0lateral,0nasal,0labial,0coronal,0anterior,0dorsal,0low,0back,0voice,0strident,0syllabic]
+1	d	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+2	g	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,-labial,-coronal,-anterior,+dorsal,0low,0back,+voice,-strident,-syllabic]
+3	p	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,+labial,-coronal,-anterior,-dorsal,0low,0back,-voice,-strident,-syllabic]
+4	t	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,-voice,-strident,-syllabic]
+5	k	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,-labial,-coronal,-anterior,+dorsal,0low,0back,-voice,-strident,-syllabic]
+6	s	[-word_boundary,-sonorant,+continuant,-lateral,-nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,-voice,+strident,-syllabic]
+7	f	[-word_boundary,-sonorant,+continuant,-lateral,-nasal,+labial,-coronal,-anterior,-dorsal,0low,0back,-voice,+strident,-syllabic]
+8	m	[-word_boundary,+sonorant,-continuant,-lateral,+nasal,+labial,-coronal,-anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+9	n	[-word_boundary,+sonorant,-continuant,-lateral,+nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+10	r	[-word_boundary,+sonorant,+continuant,-lateral,-nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+11	l	[-word_boundary,+sonorant,+continuant,+lateral,-nasal,-labial,+coronal,+anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+12	b	[-word_boundary,-sonorant,-continuant,-lateral,-nasal,+labial,-coronal,-anterior,-dorsal,0low,0back,+voice,-strident,-syllabic]
+number of segments: 13
+done
+
+Reading the natural classes ...
+0	[+word_boundary]
+1	[-word_boundary]
+2	[-continuant,+voice]
+3	[-sonorant,-coronal]
+4	[-nasal,+voice]
+5	[-continuant,-coronal]
+6	[-lateral,-dorsal,+voice]
+7	[-labial,+voice]
+8	[-continuant,-labial]
+9	[-lateral,-nasal,-labial,-strident]
+10	[-lateral,-nasal,-dorsal,-strident]
+11	[-sonorant,-labial]
+12	[+coronal,-strident]
+13	[-voice]
+14	[-nasal,+coronal]
+15	[-lateral,+coronal]
+16	[-sonorant,+voice]
+17	[-nasal]
+18	[-strident]
+19	[-coronal,+voice]
+20	[-sonorant,+labial]
+21	[-lateral,-nasal,-dorsal,+voice]
+22	[-continuant,-labial,+voice]
+23	[-dorsal]
+24	[-lateral,-nasal,-labial,+voice]
+25	[-continuant,+labial]
+26	[-coronal,-voice]
+27	[-nasal,+coronal,+voice]
+28	[-lateral,+coronal,+voice]
+29	[-continuant,+coronal]
+30	[-lateral,-nasal,+coronal,-strident]
+31	[-sonorant,+coronal]
+32	[+continuant,-lateral]
+33	[+sonorant,-labial]
+34	[+sonorant,-lateral]
+35	[-continuant,-voice]
+36	[+continuant,-labial]
+37	[-labial,-voice]
+38	[-sonorant]
+39	[-continuant]
+40	[-nasal,-strident]
+41	[-nasal,-dorsal]
+42	[-sonorant,+labial,+voice]
+43	[-dorsal,-strident]
+44	[-sonorant,+coronal,+voice]
+45	[+continuant,+labial]
+46	[+dorsal,+voice]
+47	[-labial]
+48	[+dorsal,-voice]
+49	[+lateral]
+50	[+sonorant,+labial]
+51	[+nasal,-labial]
+52	[-continuant,+labial,-voice]
+53	[+sonorant,+continuant,-lateral]
+54	[-labial,+strident]
+55	[-continuant,+coronal,-voice]
+56	[-coronal]
+57	[-lateral,+voice]
+58	[-sonorant,-continuant]
+59	[-dorsal,+voice]
+60	[-sonorant,-dorsal]
+61	[-continuant,-dorsal]
+62	[-nasal,-labial,-strident]
+63	[-nasal,-dorsal,-strident]
+64	[-lateral,-labial,-strident]
+65	[-lateral,-nasal,-labial]
+66	[+coronal]
+67	[-lateral,-nasal,+voice]
+68	[-continuant,-dorsal,+voice]
+69	[-lateral]
+70	[-sonorant,-continuant,-coronal]
+71	[-nasal,-dorsal,+voice]
+72	[+labial]
+73	[-nasal,-labial,+voice]
+74	[-sonorant,-continuant,-labial]
+75	[-sonorant,-continuant,-dorsal]
+76	[-lateral,-labial,+voice]
+77	[+coronal,+voice]
+78	[-nasal,+coronal,-strident]
+79	[+continuant]
+80	[-lateral,+coronal,-strident]
+81	[+sonorant]
+82	[-dorsal,-voice]
+83	[-lateral,-nasal,+coronal]
+84	[-sonorant,-dorsal,+voice]
+85	[-lateral,-nasal]
+86	[-lateral,-strident]
+87	[-sonorant,-coronal,+voice]
+88	[-sonorant,-labial,+voice]
+89	[+labial,+voice]
+90	[-lateral,-dorsal]
+91	[+dorsal]
+92	[-sonorant,-continuant,+labial]
+93	[-continuant,+coronal,+voice]
+94	[+labial,-voice]
+95	[-lateral,-nasal,+coronal,+voice]
+96	[-sonorant,-continuant,+coronal]
+97	[+strident]
+98	[+nasal]
+99	[-continuant,-coronal,-voice]
+100	[+sonorant,+continuant]
+101	[-continuant,-labial,-voice]
+102	[+sonorant,-lateral,-labial]
+103	[-continuant,-dorsal,-voice]
+104	[+continuant,-lateral,-labial]
+105	[+voice]
+106	[+coronal,-voice]
+107	[-lateral,-nasal,-strident]
+108	[-lateral,-nasal,-dorsal]
+109	[-labial,-strident]
+110	[-lateral,-dorsal,-strident]
+111	[-nasal,-labial]
+112	[-lateral,-labial]
+number of natural classes: 113
+
+Mapping natural classes to the segments they contain ...
+size of the natural class: 1
+[+word_boundary] -> [#] ([true, false, false, false, false, false, false, false, false, false, false, false, false])
+size of the natural class: 12
+[-word_boundary] -> [d, g, p, t, k, s, f, m, n, r, l, b] ([false, true, true, true, true, true, true, true, true, true, true, true, true])
+size of the natural class: 5
+[-continuant,+voice] -> [d, g, m, n, b] ([false, true, true, false, false, false, false, false, true, true, false, false, true])
+size of the natural class: 5
+[-sonorant,-coronal] -> [g, p, k, f, b] ([false, false, true, true, false, true, false, true, false, false, false, false, true])
+size of the natural class: 5
+[-nasal,+voice] -> [d, g, r, l, b] ([false, true, true, false, false, false, false, false, false, false, true, true, true])
+size of the natural class: 5
+[-continuant,-coronal] -> [g, p, k, m, b] ([false, false, true, true, false, true, false, false, true, false, false, false, true])
+size of the natural class: 5
+[-lateral,-dorsal,+voice] -> [d, m, n, r, b] ([false, true, false, false, false, false, false, false, true, true, true, false, true])
+size of the natural class: 5
+[-labial,+voice] -> [d, g, n, r, l] ([false, true, true, false, false, false, false, false, false, true, true, true, false])
+size of the natural class: 5
+[-continuant,-labial] -> [d, g, t, k, n] ([false, true, true, false, true, true, false, false, false, true, false, false, false])
+size of the natural class: 5
+[-lateral,-nasal,-labial,-strident] -> [d, g, t, k, r] ([false, true, true, false, true, true, false, false, false, false, true, false, false])
+size of the natural class: 5
+[-lateral,-nasal,-dorsal,-strident] -> [d, p, t, r, b] ([false, true, false, true, true, false, false, false, false, false, true, false, true])
+size of the natural class: 5
+[-sonorant,-labial] -> [d, g, t, k, s] ([false, true, true, false, true, true, true, false, false, false, false, false, false])
+size of the natural class: 5
+[+coronal,-strident] -> [d, t, n, r, l] ([false, true, false, false, true, false, false, false, false, true, true, true, false])
+size of the natural class: 5
+[-voice] -> [p, t, k, s, f] ([false, false, false, true, true, true, true, true, false, false, false, false, false])
+size of the natural class: 5
+[-nasal,+coronal] -> [d, t, s, r, l] ([false, true, false, false, true, false, true, false, false, false, true, true, false])
+size of the natural class: 5
+[-lateral,+coronal] -> [d, t, s, n, r] ([false, true, false, false, true, false, true, false, false, true, true, false, false])
+size of the natural class: 3
+[-sonorant,+voice] -> [d, g, b] ([false, true, true, false, false, false, false, false, false, false, false, false, true])
+size of the natural class: 10
+[-nasal] -> [d, g, p, t, k, s, f, r, l, b] ([false, true, true, true, true, true, true, true, false, false, true, true, true])
+size of the natural class: 10
+[-strident] -> [d, g, p, t, k, m, n, r, l, b] ([false, true, true, true, true, true, false, false, true, true, true, true, true])
+size of the natural class: 3
+[-coronal,+voice] -> [g, m, b] ([false, false, true, false, false, false, false, false, true, false, false, false, true])
+size of the natural class: 3
+[-sonorant,+labial] -> [p, f, b] ([false, false, false, true, false, false, false, true, false, false, false, false, true])
+size of the natural class: 3
+[-lateral,-nasal,-dorsal,+voice] -> [d, r, b] ([false, true, false, false, false, false, false, false, false, false, true, false, true])
+size of the natural class: 3
+[-continuant,-labial,+voice] -> [d, g, n] ([false, true, true, false, false, false, false, false, false, true, false, false, false])
+size of the natural class: 10
+[-dorsal] -> [d, p, t, s, f, m, n, r, l, b] ([false, true, false, true, true, false, true, true, true, true, true, true, true])
+size of the natural class: 3
+[-lateral,-nasal,-labial,+voice] -> [d, g, r] ([false, true, true, false, false, false, false, false, false, false, true, false, false])
+size of the natural class: 3
+[-continuant,+labial] -> [p, m, b] ([false, false, false, true, false, false, false, false, true, false, false, false, true])
+size of the natural class: 3
+[-coronal,-voice] -> [p, k, f] ([false, false, false, true, false, true, false, true, false, false, false, false, false])
+size of the natural class: 3
+[-nasal,+coronal,+voice] -> [d, r, l] ([false, true, false, false, false, false, false, false, false, false, true, true, false])
+size of the natural class: 3
+[-lateral,+coronal,+voice] -> [d, n, r] ([false, true, false, false, false, false, false, false, false, true, true, false, false])
+size of the natural class: 3
+[-continuant,+coronal] -> [d, t, n] ([false, true, false, false, true, false, false, false, false, true, false, false, false])
+size of the natural class: 3
+[-lateral,-nasal,+coronal,-strident] -> [d, t, r] ([false, true, false, false, true, false, false, false, false, false, true, false, false])
+size of the natural class: 3
+[-sonorant,+coronal] -> [d, t, s] ([false, true, false, false, true, false, true, false, false, false, false, false, false])
+size of the natural class: 3
+[+continuant,-lateral] -> [s, f, r] ([false, false, false, false, false, false, true, true, false, false, true, false, false])
+size of the natural class: 3
+[+sonorant,-labial] -> [n, r, l] ([false, false, false, false, false, false, false, false, false, true, true, true, false])
+size of the natural class: 3
+[+sonorant,-lateral] -> [m, n, r] ([false, false, false, false, false, false, false, false, true, true, true, false, false])
+size of the natural class: 3
+[-continuant,-voice] -> [p, t, k] ([false, false, false, true, true, true, false, false, false, false, false, false, false])
+size of the natural class: 3
+[+continuant,-labial] -> [s, r, l] ([false, false, false, false, false, false, true, false, false, false, true, true, false])
+size of the natural class: 3
+[-labial,-voice] -> [t, k, s] ([false, false, false, false, true, true, true, false, false, false, false, false, false])
+size of the natural class: 8
+[-sonorant] -> [d, g, p, t, k, s, f, b] ([false, true, true, true, true, true, true, true, false, false, false, false, true])
+size of the natural class: 8
+[-continuant] -> [d, g, p, t, k, m, n, b] ([false, true, true, true, true, true, false, false, true, true, false, false, true])
+size of the natural class: 8
+[-nasal,-strident] -> [d, g, p, t, k, r, l, b] ([false, true, true, true, true, true, false, false, false, false, true, true, true])
+size of the natural class: 8
+[-nasal,-dorsal] -> [d, p, t, s, f, r, l, b] ([false, true, false, true, true, false, true, true, false, false, true, true, true])
+size of the natural class: 1
+[-sonorant,+labial,+voice] -> [b] ([false, false, false, false, false, false, false, false, false, false, false, false, true])
+size of the natural class: 8
+[-dorsal,-strident] -> [d, p, t, m, n, r, l, b] ([false, true, false, true, true, false, false, false, true, true, true, true, true])
+size of the natural class: 1
+[-sonorant,+coronal,+voice] -> [d] ([false, true, false, false, false, false, false, false, false, false, false, false, false])
+size of the natural class: 1
+[+continuant,+labial] -> [f] ([false, false, false, false, false, false, false, true, false, false, false, false, false])
+size of the natural class: 1
+[+dorsal,+voice] -> [g] ([false, false, true, false, false, false, false, false, false, false, false, false, false])
+size of the natural class: 8
+[-labial] -> [d, g, t, k, s, n, r, l] ([false, true, true, false, true, true, true, false, false, true, true, true, false])
+size of the natural class: 1
+[+dorsal,-voice] -> [k] ([false, false, false, false, false, true, false, false, false, false, false, false, false])
+size of the natural class: 1
+[+lateral] -> [l] ([false, false, false, false, false, false, false, false, false, false, false, true, false])
+size of the natural class: 1
+[+sonorant,+labial] -> [m] ([false, false, false, false, false, false, false, false, true, false, false, false, false])
+size of the natural class: 1
+[+nasal,-labial] -> [n] ([false, false, false, false, false, false, false, false, false, true, false, false, false])
+size of the natural class: 1
+[-continuant,+labial,-voice] -> [p] ([false, false, false, true, false, false, false, false, false, false, false, false, false])
+size of the natural class: 1
+[+sonorant,+continuant,-lateral] -> [r] ([false, false, false, false, false, false, false, false, false, false, true, false, false])
+size of the natural class: 1
+[-labial,+strident] -> [s] ([false, false, false, false, false, false, true, false, false, false, false, false, false])
+size of the natural class: 1
+[-continuant,+coronal,-voice] -> [t] ([false, false, false, false, true, false, false, false, false, false, false, false, false])
+size of the natural class: 6
+[-coronal] -> [g, p, k, f, m, b] ([false, false, true, true, false, true, false, true, true, false, false, false, true])
+size of the natural class: 6
+[-lateral,+voice] -> [d, g, m, n, r, b] ([false, true, true, false, false, false, false, false, true, true, true, false, true])
+size of the natural class: 6
+[-sonorant,-continuant] -> [d, g, p, t, k, b] ([false, true, true, true, true, true, false, false, false, false, false, false, true])
+size of the natural class: 6
+[-dorsal,+voice] -> [d, m, n, r, l, b] ([false, true, false, false, false, false, false, false, true, true, true, true, true])
+size of the natural class: 6
+[-sonorant,-dorsal] -> [d, p, t, s, f, b] ([false, true, false, true, true, false, true, true, false, false, false, false, true])
+size of the natural class: 6
+[-continuant,-dorsal] -> [d, p, t, m, n, b] ([false, true, false, true, true, false, false, false, true, true, false, false, true])
+size of the natural class: 6
+[-nasal,-labial,-strident] -> [d, g, t, k, r, l] ([false, true, true, false, true, true, false, false, false, false, true, true, false])
+size of the natural class: 6
+[-nasal,-dorsal,-strident] -> [d, p, t, r, l, b] ([false, true, false, true, true, false, false, false, false, false, true, true, true])
+size of the natural class: 6
+[-lateral,-labial,-strident] -> [d, g, t, k, n, r] ([false, true, true, false, true, true, false, false, false, true, true, false, false])
+size of the natural class: 6
+[-lateral,-nasal,-labial] -> [d, g, t, k, s, r] ([false, true, true, false, true, true, true, false, false, false, true, false, false])
+size of the natural class: 6
+[+coronal] -> [d, t, s, n, r, l] ([false, true, false, false, true, false, true, false, false, true, true, true, false])
+size of the natural class: 4
+[-lateral,-nasal,+voice] -> [d, g, r, b] ([false, true, true, false, false, false, false, false, false, false, true, false, true])
+size of the natural class: 4
+[-continuant,-dorsal,+voice] -> [d, m, n, b] ([false, true, false, false, false, false, false, false, true, true, false, false, true])
+size of the natural class: 11
+[-lateral] -> [d, g, p, t, k, s, f, m, n, r, b] ([false, true, true, true, true, true, true, true, true, true, true, false, true])
+size of the natural class: 4
+[-sonorant,-continuant,-coronal] -> [g, p, k, b] ([false, false, true, true, false, true, false, false, false, false, false, false, true])
+size of the natural class: 4
+[-nasal,-dorsal,+voice] -> [d, r, l, b] ([false, true, false, false, false, false, false, false, false, false, true, true, true])
+size of the natural class: 4
+[+labial] -> [p, f, m, b] ([false, false, false, true, false, false, false, true, true, false, false, false, true])
+size of the natural class: 4
+[-nasal,-labial,+voice] -> [d, g, r, l] ([false, true, true, false, false, false, false, false, false, false, true, true, false])
+size of the natural class: 4
+[-sonorant,-continuant,-labial] -> [d, g, t, k] ([false, true, true, false, true, true, false, false, false, false, false, false, false])
+size of the natural class: 4
+[-sonorant,-continuant,-dorsal] -> [d, p, t, b] ([false, true, false, true, true, false, false, false, false, false, false, false, true])
+size of the natural class: 4
+[-lateral,-labial,+voice] -> [d, g, n, r] ([false, true, true, false, false, false, false, false, false, true, true, false, false])
+size of the natural class: 4
+[+coronal,+voice] -> [d, n, r, l] ([false, true, false, false, false, false, false, false, false, true, true, true, false])
+size of the natural class: 4
+[-nasal,+coronal,-strident] -> [d, t, r, l] ([false, true, false, false, true, false, false, false, false, false, true, true, false])
+size of the natural class: 4
+[+continuant] -> [s, f, r, l] ([false, false, false, false, false, false, true, true, false, false, true, true, false])
+size of the natural class: 4
+[-lateral,+coronal,-strident] -> [d, t, n, r] ([false, true, false, false, true, false, false, false, false, true, true, false, false])
+size of the natural class: 4
+[+sonorant] -> [m, n, r, l] ([false, false, false, false, false, false, false, false, true, true, true, true, false])
+size of the natural class: 4
+[-dorsal,-voice] -> [p, t, s, f] ([false, false, false, true, true, false, true, true, false, false, false, false, false])
+size of the natural class: 4
+[-lateral,-nasal,+coronal] -> [d, t, s, r] ([false, true, false, false, true, false, true, false, false, false, true, false, false])
+size of the natural class: 2
+[-sonorant,-dorsal,+voice] -> [d, b] ([false, true, false, false, false, false, false, false, false, false, false, false, true])
+size of the natural class: 9
+[-lateral,-nasal] -> [d, g, p, t, k, s, f, r, b] ([false, true, true, true, true, true, true, true, false, false, true, false, true])
+size of the natural class: 9
+[-lateral,-strident] -> [d, g, p, t, k, m, n, r, b] ([false, true, true, true, true, true, false, false, true, true, true, false, true])
+size of the natural class: 2
+[-sonorant,-coronal,+voice] -> [g, b] ([false, false, true, false, false, false, false, false, false, false, false, false, true])
+size of the natural class: 2
+[-sonorant,-labial,+voice] -> [d, g] ([false, true, true, false, false, false, false, false, false, false, false, false, false])
+size of the natural class: 2
+[+labial,+voice] -> [m, b] ([false, false, false, false, false, false, false, false, true, false, false, false, true])
+size of the natural class: 9
+[-lateral,-dorsal] -> [d, p, t, s, f, m, n, r, b] ([false, true, false, true, true, false, true, true, true, true, true, false, true])
+size of the natural class: 2
+[+dorsal] -> [g, k] ([false, false, true, false, false, true, false, false, false, false, false, false, false])
+size of the natural class: 2
+[-sonorant,-continuant,+labial] -> [p, b] ([false, false, false, true, false, false, false, false, false, false, false, false, true])
+size of the natural class: 2
+[-continuant,+coronal,+voice] -> [d, n] ([false, true, false, false, false, false, false, false, false, true, false, false, false])
+size of the natural class: 2
+[+labial,-voice] -> [p, f] ([false, false, false, true, false, false, false, true, false, false, false, false, false])
+size of the natural class: 2
+[-lateral,-nasal,+coronal,+voice] -> [d, r] ([false, true, false, false, false, false, false, false, false, false, true, false, false])
+size of the natural class: 2
+[-sonorant,-continuant,+coronal] -> [d, t] ([false, true, false, false, true, false, false, false, false, false, false, false, false])
+size of the natural class: 2
+[+strident] -> [s, f] ([false, false, false, false, false, false, true, true, false, false, false, false, false])
+size of the natural class: 2
+[+nasal] -> [m, n] ([false, false, false, false, false, false, false, false, true, true, false, false, false])
+size of the natural class: 2
+[-continuant,-coronal,-voice] -> [p, k] ([false, false, false, true, false, true, false, false, false, false, false, false, false])
+size of the natural class: 2
+[+sonorant,+continuant] -> [r, l] ([false, false, false, false, false, false, false, false, false, false, true, true, false])
+size of the natural class: 2
+[-continuant,-labial,-voice] -> [t, k] ([false, false, false, false, true, true, false, false, false, false, false, false, false])
+size of the natural class: 2
+[+sonorant,-lateral,-labial] -> [n, r] ([false, false, false, false, false, false, false, false, false, true, true, false, false])
+size of the natural class: 2
+[-continuant,-dorsal,-voice] -> [p, t] ([false, false, false, true, true, false, false, false, false, false, false, false, false])
+size of the natural class: 2
+[+continuant,-lateral,-labial] -> [s, r] ([false, false, false, false, false, false, true, false, false, false, true, false, false])
+size of the natural class: 7
+[+voice] -> [d, g, m, n, r, l, b] ([false, true, true, false, false, false, false, false, true, true, true, true, true])
+size of the natural class: 2
+[+coronal,-voice] -> [t, s] ([false, false, false, false, true, false, true, false, false, false, false, false, false])
+size of the natural class: 7
+[-lateral,-nasal,-strident] -> [d, g, p, t, k, r, b] ([false, true, true, true, true, true, false, false, false, false, true, false, true])
+size of the natural class: 7
+[-lateral,-nasal,-dorsal] -> [d, p, t, s, f, r, b] ([false, true, false, true, true, false, true, true, false, false, true, false, true])
+size of the natural class: 7
+[-labial,-strident] -> [d, g, t, k, n, r, l] ([false, true, true, false, true, true, false, false, false, true, true, true, false])
+size of the natural class: 7
+[-lateral,-dorsal,-strident] -> [d, p, t, m, n, r, b] ([false, true, false, true, true, false, false, false, true, true, true, false, true])
+size of the natural class: 7
+[-nasal,-labial] -> [d, g, t, k, s, r, l] ([false, true, true, false, true, true, true, false, false, false, true, true, false])
+size of the natural class: 7
+[-lateral,-labial] -> [d, g, t, k, s, n, r] ([false, true, true, false, true, true, true, false, false, true, true, false, false])
+
+Identifying minimal natural classes (i.e., classes that contain exactly one segment)
+minimals:
+[+word_boundary]
+[-sonorant, +coronal, +voice]
+[+dorsal, +voice]
+[-continuant, +labial, -voice]
+[-continuant, +coronal, -voice]
+[+dorsal, -voice]
+[-labial, +strident]
+[+continuant, +labial]
+[+sonorant, +labial]
+[+nasal, -labial]
+[+sonorant, +continuant, -lateral]
+[+lateral]
+[-sonorant, +labial, +voice]
+done
+
+Mapping segments to the natural classes that contain them ...
+done
+
+Mapping natural classes to slice/row/column indexations ...
+
+Reading trigram natural classes ...
+done
+default projection? true
+Projection 0 is default
+	visible segments: #, d, g, p, t, k, s, f, m, n, r, l, b, 
+	active natural classes: 
+		[+word_boundary]
+		[-word_boundary]
+		[-continuant,+voice]
+		[-sonorant,-coronal]
+		[-nasal,+voice]
+		[-continuant,-coronal]
+		[-lateral,-dorsal,+voice]
+		[-labial,+voice]
+		[-continuant,-labial]
+		[-lateral,-nasal,-labial,-strident]
+		[-lateral,-nasal,-dorsal,-strident]
+		[-sonorant,-labial]
+		[+coronal,-strident]
+		[-voice]
+		[-nasal,+coronal]
+		[-lateral,+coronal]
+		[-sonorant,+voice]
+		[-nasal]
+		[-strident]
+		[-coronal,+voice]
+		[-sonorant,+labial]
+		[-lateral,-nasal,-dorsal,+voice]
+		[-continuant,-labial,+voice]
+		[-dorsal]
+		[-lateral,-nasal,-labial,+voice]
+		[-continuant,+labial]
+		[-coronal,-voice]
+		[-nasal,+coronal,+voice]
+		[-lateral,+coronal,+voice]
+		[-continuant,+coronal]
+		[-lateral,-nasal,+coronal,-strident]
+		[-sonorant,+coronal]
+		[+continuant,-lateral]
+		[+sonorant,-labial]
+		[+sonorant,-lateral]
+		[-continuant,-voice]
+		[+continuant,-labial]
+		[-labial,-voice]
+		[-sonorant]
+		[-continuant]
+		[-nasal,-strident]
+		[-nasal,-dorsal]
+		[-sonorant,+labial,+voice]
+		[-dorsal,-strident]
+		[-sonorant,+coronal,+voice]
+		[+continuant,+labial]
+		[+dorsal,+voice]
+		[-labial]
+		[+dorsal,-voice]
+		[+lateral]
+		[+sonorant,+labial]
+		[+nasal,-labial]
+		[-continuant,+labial,-voice]
+		[+sonorant,+continuant,-lateral]
+		[-labial,+strident]
+		[-continuant,+coronal,-voice]
+		[-coronal]
+		[-lateral,+voice]
+		[-sonorant,-continuant]
+		[-dorsal,+voice]
+		[-sonorant,-dorsal]
+		[-continuant,-dorsal]
+		[-nasal,-labial,-strident]
+		[-nasal,-dorsal,-strident]
+		[-lateral,-labial,-strident]
+		[-lateral,-nasal,-labial]
+		[+coronal]
+		[-lateral,-nasal,+voice]
+		[-continuant,-dorsal,+voice]
+		[-lateral]
+		[-sonorant,-continuant,-coronal]
+		[-nasal,-dorsal,+voice]
+		[+labial]
+		[-nasal,-labial,+voice]
+		[-sonorant,-continuant,-labial]
+		[-sonorant,-continuant,-dorsal]
+		[-lateral,-labial,+voice]
+		[+coronal,+voice]
+		[-nasal,+coronal,-strident]
+		[+continuant]
+		[-lateral,+coronal,-strident]
+		[+sonorant]
+		[-dorsal,-voice]
+		[-lateral,-nasal,+coronal]
+		[-sonorant,-dorsal,+voice]
+		[-lateral,-nasal]
+		[-lateral,-strident]
+		[-sonorant,-coronal,+voice]
+		[-sonorant,-labial,+voice]
+		[+labial,+voice]
+		[-lateral,-dorsal]
+		[+dorsal]
+		[-sonorant,-continuant,+labial]
+		[-continuant,+coronal,+voice]
+		[+labial,-voice]
+		[-lateral,-nasal,+coronal,+voice]
+		[-sonorant,-continuant,+coronal]
+		[+strident]
+		[+nasal]
+		[-continuant,-coronal,-voice]
+		[+sonorant,+continuant]
+		[-continuant,-labial,-voice]
+		[+sonorant,-lateral,-labial]
+		[-continuant,-dorsal,-voice]
+		[+continuant,-lateral,-labial]
+		[+voice]
+		[+coronal,-voice]
+		[-lateral,-nasal,-strident]
+		[-lateral,-nasal,-dorsal]
+		[-labial,-strident]
+		[-lateral,-dorsal,-strident]
+		[-nasal,-labial]
+		[-lateral,-labial]
+
+Determining the size of each natural class on each projection
+(ignore sizes for [+word_boundary] class) ...
+Projection: default
+	[+word_boundary]	1
+	[-word_boundary]	12
+	[-continuant, +voice]	5
+	[-sonorant, -coronal]	5
+	[-nasal, +voice]	5
+	[-continuant, -coronal]	5
+	[-lateral, -dorsal, +voice]	5
+	[-labial, +voice]	5
+	[-continuant, -labial]	5
+	[-lateral, -nasal, -labial, -strident]	5
+	[-lateral, -nasal, -dorsal, -strident]	5
+	[-sonorant, -labial]	5
+	[+coronal, -strident]	5
+	[-voice]	5
+	[-nasal, +coronal]	5
+	[-lateral, +coronal]	5
+	[-sonorant, +voice]	3
+	[-nasal]	10
+	[-strident]	10
+	[-coronal, +voice]	3
+	[-sonorant, +labial]	3
+	[-lateral, -nasal, -dorsal, +voice]	3
+	[-continuant, -labial, +voice]	3
+	[-dorsal]	10
+	[-lateral, -nasal, -labial, +voice]	3
+	[-continuant, +labial]	3
+	[-coronal, -voice]	3
+	[-nasal, +coronal, +voice]	3
+	[-lateral, +coronal, +voice]	3
+	[-continuant, +coronal]	3
+	[-lateral, -nasal, +coronal, -strident]	3
+	[-sonorant, +coronal]	3
+	[+continuant, -lateral]	3
+	[+sonorant, -labial]	3
+	[+sonorant, -lateral]	3
+	[-continuant, -voice]	3
+	[+continuant, -labial]	3
+	[-labial, -voice]	3
+	[-sonorant]	8
+	[-continuant]	8
+	[-nasal, -strident]	8
+	[-nasal, -dorsal]	8
+	[-sonorant, +labial, +voice]	1
+	[-dorsal, -strident]	8
+	[-sonorant, +coronal, +voice]	1
+	[+continuant, +labial]	1
+	[+dorsal, +voice]	1
+	[-labial]	8
+	[+dorsal, -voice]	1
+	[+lateral]	1
+	[+sonorant, +labial]	1
+	[+nasal, -labial]	1
+	[-continuant, +labial, -voice]	1
+	[+sonorant, +continuant, -lateral]	1
+	[-labial, +strident]	1
+	[-continuant, +coronal, -voice]	1
+	[-coronal]	6
+	[-lateral, +voice]	6
+	[-sonorant, -continuant]	6
+	[-dorsal, +voice]	6
+	[-sonorant, -dorsal]	6
+	[-continuant, -dorsal]	6
+	[-nasal, -labial, -strident]	6
+	[-nasal, -dorsal, -strident]	6
+	[-lateral, -labial, -strident]	6
+	[-lateral, -nasal, -labial]	6
+	[+coronal]	6
+	[-lateral, -nasal, +voice]	4
+	[-continuant, -dorsal, +voice]	4
+	[-lateral]	11
+	[-sonorant, -continuant, -coronal]	4
+	[-nasal, -dorsal, +voice]	4
+	[+labial]	4
+	[-nasal, -labial, +voice]	4
+	[-sonorant, -continuant, -labial]	4
+	[-sonorant, -continuant, -dorsal]	4
+	[-lateral, -labial, +voice]	4
+	[+coronal, +voice]	4
+	[-nasal, +coronal, -strident]	4
+	[+continuant]	4
+	[-lateral, +coronal, -strident]	4
+	[+sonorant]	4
+	[-dorsal, -voice]	4
+	[-lateral, -nasal, +coronal]	4
+	[-sonorant, -dorsal, +voice]	2
+	[-lateral, -nasal]	9
+	[-lateral, -strident]	9
+	[-sonorant, -coronal, +voice]	2
+	[-sonorant, -labial, +voice]	2
+	[+labial, +voice]	2
+	[-lateral, -dorsal]	9
+	[+dorsal]	2
+	[-sonorant, -continuant, +labial]	2
+	[-continuant, +coronal, +voice]	2
+	[+labial, -voice]	2
+	[-lateral, -nasal, +coronal, +voice]	2
+	[-sonorant, -continuant, +coronal]	2
+	[+strident]	2
+	[+nasal]	2
+	[-continuant, -coronal, -voice]	2
+	[+sonorant, +continuant]	2
+	[-continuant, -labial, -voice]	2
+	[+sonorant, -lateral, -labial]	2
+	[-continuant, -dorsal, -voice]	2
+	[+continuant, -lateral, -labial]	2
+	[+voice]	7
+	[+coronal, -voice]	2
+	[-lateral, -nasal, -strident]	7
+	[-lateral, -nasal, -dorsal]	7
+	[-labial, -strident]	7
+	[-lateral, -dorsal, -strident]	7
+	[-nasal, -labial]	7
+	[-lateral, -labial]	7
+done
+
+Ordering natural classes by (descending) size on each projection
+Projection: default
+[0, 1, 69, 17, 18, 23, 85, 86, 90, 38, 39, 40, 41, 43, 47, 105, 107, 108, 109, 110, 111, 112, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 67, 68, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 16, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 84, 87, 88, 89, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 106, 42, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55]
+
+Determining the simplified representations of segments on projections ...
+Segment representations on projection default
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+done
+
+Reading the corpus ...
+size of corpus: 6918
+empirical length distribution: [0, 0, 6918, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+maximum nonzero length: 2
+done
+done
+
+Reading the constraints and weights ...
+Gaussian regularizer: mu=0.0 sigma^2=1.0
+[+nasal]-> [., ., ., ., +, ., ., ., ., ., ., ., ., .]
+[98]
+*[+nasal]	(tier=default)
+[+strident]-> [., ., ., ., ., ., ., ., ., ., ., ., +, .]
+[97]
+*[+strident]	(tier=default)
+[-word_boundary]-> [-, ., ., ., ., ., ., ., ., ., ., ., ., .]
+[-sonorant]-> [., -, ., ., ., ., ., ., ., ., ., ., ., .]
+[1, 38]
+*[-word_boundary][-sonorant]	(tier=default)
+[+sonorant]-> [., +, ., ., ., ., ., ., ., ., ., ., ., .]
+[-word_boundary]-> [-, ., ., ., ., ., ., ., ., ., ., ., ., .]
+[81, 1]
+*[+sonorant][-word_boundary]	(tier=default)
+*[+nasal]	(tier=default)
+*[+strident]	(tier=default)
+*[-word_boundary][-sonorant]	(tier=default)
+*[+sonorant][-word_boundary]	(tier=default)
+number of constraints: 4
+Compiling new constraint *[+nasal]	(tier=default) ...
+
+Intersecting the new constraint with the grammar ...
+expectation graph size: 3 states, 14 transitions
+Compiling new constraint *[+strident]	(tier=default) ...
+
+Intersecting the new constraint with the grammar ...
+expectation graph size: 3 states, 14 transitions
+Compiling new constraint *[-word_boundary][-sonorant]	(tier=default) ...
+
+Intersecting the new constraint with the grammar ...
+expectation graph size: 4 states, 27 transitions
+Compiling new constraint *[+sonorant][-word_boundary]	(tier=default) ...
+
+Intersecting the new constraint with the grammar ...
+expectation graph size: 5 states, 40 transitions
+0	3.064
+1	1.72
+2	3.757
+3	1.489
+number of weights: 4
+done
+
+Training the weights of the random field ...
+--- starting minimization ---
+... current parameter settings ...
+...   tolx   ... 4.9E-324
+...   tolfx   ... 4.9E-324
+... maxFun  ... 500
+
+... start vector ...
+1.0  1.0  1.0  1.0  
+
+... start direction ...
+1217.7429453742977  368.2431304238344  3288.0541564560385  898.716151973306  
+
+Function value: 0.0
+
+... new vector ...
+4.50997348420794  2.061409247689874  10.47735558447686  3.590423434796502  
+
+... new direction ...
+87.64814978559988  -365.8222267599305  33.76715745164597  69.5477600434911  
+... numFun  ... 2
+... numGrad  ... 3
+... numLin  ... 1
+
+
+Function value: 0.0
+
+... new vector ...
+4.696934980648935  1.281077077373478  10.549384010669101  3.7387751492782906  
+
+... new direction ...
+58.35849003648658  -66.76858273422062  -9.959913907446847  46.59360246005138  
+... numFun  ... 3
+... numGrad  ... 5
+... numLin  ... 2
+
+
+Function value: 0.0
+
+... new vector ...
+4.8956219498753475  1.0537571564037762  10.515474546822634  3.897407452004766  
+
+... new direction ...
+94.51964241147402  12.937783252024438  -18.032244386189213  76.20747569346798  
+... numFun  ... 4
+... numGrad  ... 8
+... numLin  ... 3
+
+
+Function value: 0.0
+
+... new vector ...
+6.639205965190414  1.2924177299768138  10.18283751741934  5.30319076938338  
+
+... new direction ...
+105.15521109322653  -55.37083023272301  -28.926211354568608  88.04744636080608  
+... numFun  ... 5
+... numGrad  ... 13
+... numLin  ... 4
+
+
+Function value: 0.0
+
+... new vector ...
+6.819662229214132  1.1973961608523869  10.133197409438594  5.454288494944631  
+
+... new direction ...
+0.74351213039456  -16.680732995381312  -9.225657610970988  3.514713111577514  
+... numFun  ... 6
+... numGrad  ... 15
+... numLin  ... 5
+
+
+Function value: 0.0
+
+... new vector ...
+6.821375516250533  1.1589584778202628  10.111938577281062  5.462387505256053  
+
+... new direction ...
+0.9853932304052978  0.04790494179129556  -12.366335234136368  4.615888178437549  
+... numFun  ... 7
+... numGrad  ... 18
+... numLin  ... 6
+
+
+Function value: 0.0
+
+... new vector ...
+6.978503003931335  1.1665972385899765  8.14004438600553  6.198421497081932  
+
+... new direction ...
+-0.5348451635763913  2.2581395280186127  -1.465382379631258  -1.946785589047714  
+... numFun  ... 8
+... numGrad  ... 26
+... numLin  ... 7
+
+
+Function value: 0.0
+
+... new vector ...
+6.976135846752044  1.1765914790909981  8.133558788571767  6.1898052698118935  
+
+... new direction ...
+-1.3586720995359503  -0.07332795012106041  -3.727239133250321  -4.9601901493267295  
+... numFun  ... 9
+... numGrad  ... 28
+... numLin  ... 8
+
+
+Function value: 0.0
+
+... new vector ...
+6.901253142200672  1.1725500365485713  7.928133397925398  5.916426245102754  
+
+... new direction ...
+0.059203242146796065  -1.2353148249142831  0.31490690498446483  -0.2772853318725117  
+... numFun  ... 10
+... numGrad  ... 34
+... numLin  ... 9
+
+
+Function value: 0.0
+
+... new vector ...
+6.901361731796263  1.1702842427778042  7.9287109948984895  5.91591765298922  
+
+... new direction ...
+0.0629908469497912  0.001428484703784691  0.3360372545641807  -0.29687045488752384  
+... numFun  ... 11
+... numGrad  ... 36
+... numLin  ... 10
+
+
+Function value: 0.0
+
+... new vector ...
+6.908617233143352  1.1704487805351844  7.9674169160159805  5.881723097912603  
+
+... new direction ...
+0.004753011487153341  -0.04619278122945831  -0.021693682477518378  -0.06092524234007278  
+... numFun  ... 12
+... numGrad  ... 44
+... numLin  ... 11
+
+
+Function value: 0.0
+
+... new vector ...
+6.908638396214888  1.170243104378871  7.967320323580767  5.881451824580852  
+
+... new direction ...
+0.008603127739332979  0.002610422800596382  -0.07286029945326783  -0.13838751403793298  
+... numFun  ... 13
+... numGrad  ... 46
+... numLin  ... 12
+
+
+Function value: 0.0
+
+... new vector ...
+6.909060607987103  1.17037121490684  7.963744591929635  5.874660243736689  
+
+... new direction ...
+-0.0020835002723893436  -0.0016793732503274932  -0.007696321239996383  0.0023513820138542185  
+... numFun  ... 14
+... numGrad  ... 52
+... numLin  ... 13
+
+
+Function value: 0.0
+
+... new vector ...
+6.90899678420467  1.1703197707316833  7.96350883082182  5.87473227353004  
+
+... new direction ...
+-0.027445765325540085  0.008047150182556077  -0.10018811364670445  0.032126105630540705  
+... numFun  ... 15
+... numGrad  ... 54
+... numLin  ... 14
+
+
+Function value: 0.0
+
+... new vector ...
+6.9088262782705  1.17036976339332  7.962886415388786  5.874931855927791  
+
+... new direction ...
+-3.897288083198225E-4  -3.547972937795363E-5  3.376242090553987E-4  0.001765072705538818  
+... numFun  ... 16
+... numGrad  ... 56
+... numLin  ... 15
+
+
+Function value: 0.0
+
+... new vector ...
+6.908773735007445  1.1703649800139189  7.962931933906409  5.875169823143707  
+
+... new direction ...
+-8.748808508528237E-4  0.0027701412642014453  0.0010515833403813286  0.004452906578687253  
+... numFun  ... 17
+... numGrad  ... 63
+... numLin  ... 16
+
+
+Function value: 0.0
+
+... new vector ...
+6.9087721919630125  1.1703698657661348  7.962933788604472  5.875177676821952  
+
+... new direction ...
+1.06450761101952E-4  -1.1848633944707803E-6  1.9349665805891742E-4  1.528183548255636E-5  
+... numFun  ... 18
+... numGrad  ... 65
+... numLin  ... 17
+
+
+Function value: 0.0
+
+... new vector ...
+6.908784158563402  1.1703697325704054  7.962955540418736  5.875179394720599  
+
+... new direction ...
+2.387889834000196E-5  4.533167526531509E-5  4.53305872189094E-6  -2.2503850900884974E-5  
+... numFun  ... 19
+... numGrad  ... 73
+... numLin  ... 18
+
+
+Function value: 0.0
+
+... new vector ...
+6.908784216577234  1.1703698427038032  7.962955551431812  5.875179340047446  
+
+... new direction ...
+2.6946971693849257E-5  -3.9250205628255653E-7  -5.6616591889153336E-6  -3.2518127173022854E-5  
+... numFun  ... 20
+... numGrad  ... 75
+... numLin  ... 19
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786743688894  1.1703698058946013  7.962955020476233  5.875176290467729  
+
+... new direction ...
+-2.614978796275783E-6  8.623887239536269E-7  -2.8767062468717035E-6  -2.6762095903373776E-6  
+... numFun  ... 21
+... numGrad  ... 82
+... numLin  ... 20
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786648205618  1.1703698373838431  7.962954915436248  5.875176192748674  
+
+... new direction ...
+-3.998731158177115E-5  -5.251171598001334E-6  -4.3270971741275775E-5  -3.9930417696773815E-5  
+... numFun  ... 22
+... numGrad  ... 84
+... numLin  ... 21
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786420432084  1.1703698074724072  7.962954668958508  5.875175965299215  
+
+... new direction ...
+-5.999384951819665E-7  1.467787713908328E-8  3.0774446551620504E-7  8.679148672334717E-8  
+... numFun  ... 23
+... numGrad  ... 86
+... numLin  ... 22
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786350453604  1.1703698091844752  7.962954704854671  5.875175975422813  
+
+... new direction ...
+-1.3492424406006037E-6  -9.750913904589573E-7  7.419284777386067E-7  2.7102265647992077E-7  
+... numFun  ... 24
+... numGrad  ... 93
+... numLin  ... 23
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786348068264  1.1703698074606008  7.962954706166334  5.875175975901957  
+
+... new direction ...
+1.890343124916457E-8  3.584632968855726E-10  3.9656675265456494E-8  7.211333132895664E-8  
+... numFun  ... 25
+... numGrad  ... 95
+... numLin  ... 24
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786350569298  1.1703698075080275  7.9629547114131425  5.8751759854429695  
+
+... new direction ...
+1.0017773110548566E-8  -1.957899040752146E-8  -8.807938789170694E-9  1.1241746763046991E-8  
+... numFun  ... 26
+... numGrad  ... 103
+... numLin  ... 25
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786350596862  1.1703698074541558  7.962954711388908  5.875175985473901  
+
+... new direction ...
+1.4156544411862764E-8  3.2468374439312715E-10  -1.7462104123189227E-8  1.1293489261163163E-8  
+... numFun  ... 27
+... numGrad  ... 105
+... numLin  ... 26
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351625226  1.1703698074777416  7.96295471012042  5.875175986294287  
+
+... new direction ...
+2.700107421789886E-11  -3.2523071451733546E-10  -8.748773244661598E-10  -1.080434467332037E-9  
+... numFun  ... 28
+... numGrad  ... 112
+... numLin  ... 27
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351625932  1.170369807469232  7.962954710097529  5.875175986266017  
+
+... new direction ...
+2.567338289867509E-10  9.52737693363282E-10  -1.0625420916199058E-8  -1.3367343161039345E-8  
+... numFun  ... 29
+... numGrad  ... 114
+... numLin  ... 28
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351628083  1.170369807477214  7.9629547100085105  5.8751759861540265  
+
+... new direction ...
+-6.968025137439916E-11  -6.249827079119934E-12  1.816436663880876E-10  -2.2521315972684108E-10  
+... numFun  ... 30
+... numGrad  ... 116
+... numLin  ... 29
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619671  1.1703698074764595  7.962954710030438  5.875175986126839  
+
+... new direction ...
+-1.3840348265586837E-10  3.9178804180220467E-10  3.750547381504621E-10  -4.2554920974869704E-10  
+... numFun  ... 31
+... numGrad  ... 122
+... numLin  ... 30
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619429  1.1703698074771456  7.962954710031094  5.875175986126094  
+
+... new direction ...
+-2.4208677146059686E-12  -1.341505838362821E-13  1.926314405239337E-11  1.332051730533915E-11  
+... numFun  ... 32
+... numGrad  ... 124
+... numLin  ... 31
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619141  1.1703698074771296  7.9629547100333875  5.8751759861276796  
+
+... new direction ...
+8.203554520357366E-14  6.97384316618483E-12  -1.6209420290267428E-13  5.86185496785179E-12  
+... numFun  ... 33
+... numGrad  ... 132
+... numLin  ... 32
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619141  1.1703698074771474  7.9629547100333875  5.875175986127695  
+
+... new direction ...
+4.453028407028527E-13  -5.98625506747055E-14  -2.8249754681066513E-12  6.867094309912132E-12  
+... numFun  ... 34
+... numGrad  ... 134
+... numLin  ... 33
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619181  1.170369807477142  7.962954710033136  5.875175986128305  
+
+... new direction ...
+9.025555291174127E-14  2.7051473414797303E-13  -5.4832985865686E-13  -5.972720233296779E-14  
+... numFun  ... 35
+... numGrad  ... 141
+... numLin  ... 34
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619182  1.170369807477144  7.962954710033132  5.875175986128304  
+
+... new direction ...
+3.778211924942324E-13  -7.46368029143395E-14  -2.2861405894815303E-12  -3.999063696324486E-13  
+... numFun  ... 36
+... numGrad  ... 143
+... numLin  ... 35
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619191  1.1703698074771423  7.962954710033078  5.875175986128294  
+
+... new direction ...
+1.878655689201675E-14  4.1177502167833656E-14  -6.464421866399985E-14  -1.484629075112995E-13  
+... numFun  ... 37
+... numGrad  ... 147
+... numLin  ... 36
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619191  1.1703698074771431  7.9629547100330775  5.8751759861282915  
+
+... new direction ...
+1.6046468626783762E-13  -6.751958020761148E-14  -5.06180614896593E-13  -1.3519252322708073E-12  
+... numFun  ... 38
+... numGrad  ... 149
+... numLin  ... 37
+
+
+Function value: 0.0
+
+... new vector ...
+6.9087863516191925  1.1703698074771425  7.962954710033072  5.875175986128278  
+
+... new direction ...
+-8.881784197001252E-15  -2.970956813896919E-13  8.260059303211165E-14  -2.220446049250313E-14  
+... numFun  ... 39
+... numGrad  ... 151
+... numLin  ... 38
+
+
+Function value: 0.0
+
+... new vector ...
+6.9087863516191925  1.170369807477142  7.962954710033072  5.875175986128278  
+
+... new direction ...
+-1.3608114801085626E-14  0.0  1.2655546765009632E-13  -3.402028700271407E-14  
+... numFun  ... 40
+... numGrad  ... 153
+... numLin  ... 39
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.170369807477142  7.962954710033082  5.8751759861282755  
+
+... new direction ...
+-2.2101458295061666E-15  1.580957587066223E-13  -1.2948329102157338E-15  -5.5253645737654156E-15  
+... numFun  ... 41
+... numGrad  ... 161
+... numLin  ... 40
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.1703698074771423  7.962954710033082  5.8751759861282755  
+
+... new direction ...
+-4.337270195218491E-15  2.524354896707238E-29  -6.829403595346791E-15  -1.0843175488046227E-14  
+... numFun  ... 42
+... numGrad  ... 163
+... numLin  ... 41
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.1703698074771423  7.962954710033082  5.875175986128275  
+
+... new direction ...
+-2.4868995751603505E-15  -1.8318679906315083E-13  -6.4478809440758045E-15  0.0  
+... numFun  ... 43
+... numGrad  ... 170
+... numLin  ... 42
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.170369807477142  7.962954710033082  5.875175986128275  
+
+... new direction ...
+-3.9226265333568195E-15  0.0  -1.0893787163269809E-14  1.7763568394002505E-15  
+... numFun  ... 44
+... numGrad  ... 172
+... numLin  ... 43
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.170369807477142  7.962954710033081  5.875175986128275  
+
+... new direction ...
+-2.415986048830281E-15  1.580957587066223E-13  0.0  2.0660121790532172E-15  
+... numFun  ... 45
+... numGrad  ... 179
+... numLin  ... 44
+
+
+Function value: 0.0
+
+... new vector ...
+6.908786351619192  1.1703698074771423  7.962954710033081  5.875175986128275  
+
+... new direction ...
+-4.57577887631736E-15  2.524354896707238E-29  1.7763568394002505E-15  4.170261400803206E-15  
+... numFun  ... 46
+... numGrad  ... 181
+... numLin  ... 45
+
+
+... final vector ...
+6.908786351619192  1.1703698074771423  7.962954710033081  5.875175986128275  
+... numFun  ... 47
+... numLin  ... 46
+
+--- end of minimization ---
+Observed: 1 x 4 matrix
+0 648 0 0
+Expected: 1 x 4 matrix
+6.908786 649.17037 7.962955 5.875176
+0	*[+nasal]	(tier=default)	weight=	6.908786351619192
+1	*[+strident]	(tier=default)	weight=	1.1703698074771423
+2	*[-word_boundary][-sonorant]	(tier=default)	weight=	7.962954710033081
+3	*[+sonorant][-word_boundary]	(tier=default)	weight=	5.875175986128275
+done
+
+Testing on a word list ...
+number of test words: 15
+
+Generating a random sample with the current field ...
+8 acceptance rate: NaN
+7 acceptance rate: NaN
+6 acceptance rate: NaN
+5 acceptance rate: NaN
+4 acceptance rate: NaN
+3 acceptance rate: NaN
+2 acceptance rate: NaN
+1 acceptance rate: NaN
+
+total number of samples: 3459
+getRandomSample() time: 0.008
+total number of samples: 3459
+number of distinct samples: 23
+d r , d l , g r , g l , p r , p l , p b , t m , t n , t r , t l , k r , k l , s r , s l , f r , f l , l r , l l , b m , b n , b r , b l , 

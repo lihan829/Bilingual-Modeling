@@ -1,0 +1,22 @@
+g b	4	[][-son,+voice];[+voice][-approx];[-cont][-approx];[-cor][-approx]
+w p	5	[+voice][-approx];[-cor][-approx];[+son][];[+lab][+lab];[+voice,+cont][+cons]
+p t͡ʃ	4	[-cont,+delrel];[][+delrel];[-cont][-approx];[-cor][-approx]
+b v	7	[][+delrel];[][-son,+voice];[+voice][-approx];[-cont][-approx];[-cor][-approx];[+lab][+lab];[-dor,+voice][+lab]
+b n	3	[+voice][-approx];[-cont][-approx];[-cor][-approx]
+b g	4	[][-son,+voice];[+voice][-approx];[-cont][-approx];[-cor][-approx]
+k t͡ʃ	4	[-cont,+delrel];[][+delrel];[-cont][-approx];[-cor][-approx]
+p n	2	[-cont][-approx];[-cor][-approx]
+d r	0	
+f l	0	
+g v	5	[][+delrel];[][-son,+voice];[+voice][-approx];[-cont][-approx];[-cor][-approx]
+k l	0	
+l n	4	[+voice][-approx];[+son][];[-strid][-round];[+voice,+cont][+cons]
+m l	1	[+son][]
+p l	0	
+p s	3	[][+delrel];[-cont][-approx];[-cor][-approx]
+p t	2	[-cont][-approx];[-cor][-approx]
+s t	0	
+t r	0	
+v n	3	[+voice][-approx];[-cor][-approx];[+voice,+cont][+cons]
+z d	4	[+voice,+strid];[][-son,+voice];[+voice][-approx];[+voice,+cont][+cons]
+p r	0

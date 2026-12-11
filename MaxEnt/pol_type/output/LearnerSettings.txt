@@ -1,0 +1,21 @@
+; This file is a record of the settings for a run of the phonotactic learning program, indicating time of run and the settings that were used.
+; Where a field is left blank, it means that the default setting for the program was used (see manual).
+; 
+; Location of the input files:  /Users/hanli/Documents/UCLAPhonotacticLearner/pol_type
+; Time and date that the program ran:  Mon Nov 16 15:37:47 EST 2026
+
+Task 0
+FeatureFile pol_feat.csv
+LearningFile Polish_onsets.txt
+TestFile test.txt
+ProjectionsFile 
+NGramConstraints 
+UserConstraints 
+MaxConstraints 100
+Sigma2 
+LearningSampleSize 
+MaxGramSize 3
+MaxOE 
+Smoothing 
+MaxPath 
+AllowComplements false
