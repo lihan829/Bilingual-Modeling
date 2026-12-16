@@ -1,0 +1,491 @@
+---
+title: "Onset frequencies (EN, PL, ES)"
+output: html_notebook
+---
+
+
+Setup
+```{r}
+#setup
+library(dplyr)
+library(stringr)
+library(readxl)
+library(tidyr)
+library(writexl)
+
+# File paths
+SUBTLEX_EN_PATH <- "~/Library/CloudStorage/GoogleDrive-katerina.tetzloff@stonybrook.edu/My Drive/___SBU/__ResearchProjects/Bilingual phonotactic learner/Frequency data/__SUBTLEXusExcel2007.xlsx"
+SUBTLEX_PL_PATH <- "~/Library/CloudStorage/GoogleDrive-katerina.tetzloff@stonybrook.edu/My Drive/___SBU/__ResearchProjects/Bilingual phonotactic learner/Frequency data/subtlex-pl-use.xlsx"
+SUBTLEX_ES_PATH <- "~/Library/CloudStorage/GoogleDrive-katerina.tetzloff@stonybrook.edu/My Drive/___SBU/__ResearchProjects/Bilingual phonotactic learner/Frequency data/SUBTLEX-ESP_noloan.xlsx"
+
+###Clean Data
+
+  # Polish obstruent voicing assimilation inside the onset
+  # (kw -> k f, trz -> t ʂ, wsz -> f ʂ). pol_train_ipa targets use these assimilated forms ("k f", "t ʂ", "f ʂ"), 
+  # so this should stay TRUE.
+PL_VOICING_ASSIMILATION <- TRUE
+
+# Spanish z / ce / ci: FALSE = Peninsular distinción (θ), TRUE = seseo (s)
+SPANISH_SESEO <- TRUE
+
+
+# words (filters out one-off names, typos and abbreviations). Set to 1 to keep all.
+MIN_TYPES_LONG <- 2
+MIN_TYPES_ALL <- 2   # keep any attested onset (C, CC, CCC...) found in >= this many words
+
+#Target clusters: IPA labels from training files 
+#English
+TARGET_EN_IPA <- c(
+  "p l","p r","b l","b r","t r","d r","k l","k r","g l","g r",
+  "f l","f r","s p","s t","s k","s m","s n","s l",
+  "p j","b j","f j","v j","k j","k w","g w","s w","θ r","θ w","ʃ r", "t w"
+)
+
+#Polish
+TARGET_PL_IPA <- c(
+  "b j","b l","b r","b w","b z","b ʐ","b ʑ",
+  "ɕ f","ɕ l","ɕ m","ɕ ɲ","ɕ p","ɕ r","ɕ t͡ɕ",
+  "d b","d j","d l","d m","d n","d ɲ","d r","d v","d w","d ʐ",
+  "d͡z b","d͡ʐ v","d͡ʑ v",
+  "f ɕ","f j","f k","f l","f p","f r","f s","f ʂ","f t","f t͡ɕ","f t͡s","f t͡ʂ","f x",
+  "g d","g d͡ʐ","g j","g l","g m","g n","g ɲ","g r","g v","g w","g z","g ʐ",
+  "k ɕ","k f","k l","k m","k n","k r","k ʂ","k t","k t͡ɕ","k w",
+  "l j","l n","l ɲ","l v","l ʐ",
+  "m j","m l","m n","m ɲ","m r","m ʂ","m w","m x","m ʐ",
+  "p ɕ","p j","p l","p ɲ","p r","p s","p ʂ","p t","p t͡ɕ","p w","p x",
+  "r d͡z","r j","r t","r v","r ʐ",
+  "s ɕ","s f","s k","s l","s m","s n","s p","s r","s ʂ","s t","s t͡s","s t͡ʂ","s w","s x",
+  "ʂ f","ʂ k","ʂ l","ʂ m","ʂ n","ʂ p","ʂ r","ʂ t","ʂ t͡ʂ","ʂ w",
+  "t f","t j","t k","t l","t n","t ɲ","t r","t ʂ","t w","t x",
+  "t͡ɕ f","t͡ɕ m",
+  "t͡s f","t͡s m","t͡s n",
+  "t͡ʂ f","t͡ʂ k","t͡ʂ t","t͡ʂ t͡ɕ","t͡ʂ t͡s","t͡ʂ v","t͡ʂ w","t͡ʂ x",
+  "v b","v d","v d͡ʑ","v g","v j","v l","v m","v n","v ɲ","v r","v w","v z","v ʐ","v ʑ",
+  "w b","w g","w z",
+  "x f","x j","x l","x m","x r","x ʂ","x t͡ɕ","x t͡s","x w",
+  "z b","z d","z d͡ʐ","z g","z j","z l","z m","z n","z ɲ","z v","z w","z ʐ",
+  "ʐ b","ʐ m","ʐ n","ʐ v","ʐ w",
+  "ʑ l","ʑ r"
+)
+
+#Spanish
+TARGET_ES_IPA <- c(
+  "p l","p r","b l","b r","t r","d r","k l","k r","g l","g r", "f l", "f r"
+)
+
+### Singleton onset inventories
+#English
+SINGLETON_EN_IPA <- c("p","b","t","d","k","g","f","v","θ","ð","s","z","ʃ","ʒ","h",
+                      "t͡ʃ","d͡ʒ","m","n","l","r","j","w")
+#Polish
+SINGLETON_PL_IPA <- c("p","b","t","d","k","g","f","v","s","z","ʂ","ʐ","ɕ","ʑ","x",
+                      "t͡s","d͡z","t͡ʂ","d͡ʐ","t͡ɕ","d͡ʑ","m","n","ɲ","l","r","j","w")
+#Spanish
+SINGLETON_ES_IPA <- c("p","b","t","d","k","g","f", if (!SPANISH_SESEO) "θ",
+                      "s","x","ʝ","ʎ","t͡ʃ","m","n","ɲ","l","r","w")
+
+
+# Data organizing
+# df needs columns: word, freq, onset ("" = vowel-initial, NA = unparseable)
+# total = token count of the WHOLE corpus, so Zipf values are comparable
+# across languages and across singletons vs clusters.
+# Singletons and 2-consonant clusters come from the target lists;
+# 3+ consonant onsets are every attested one with type_freq >= MIN_TYPES_LONG.
+# `examples` = the 3 most frequent words with that onset, for checking.
+summarise_onsets <- function(df, total, lang, singletons, clusters) {
+  counts <- df %>%
+    filter(!is.na(onset), onset != "") %>%
+    arrange(desc(freq)) %>%
+    group_by(onset) %>%
+    summarise(token_freq = sum(freq), type_freq = n(),
+              examples = paste(head(word, 3), collapse = ", "),
+              .groups = "drop") %>%
+    mutate(n_seg = str_count(onset, " ") + 1L)
+
+  unexpected <- counts %>% filter(n_seg == 1, !onset %in% singletons)
+  if (nrow(unexpected) > 0) {
+    message("  Attested singletons not in inventory (excluded): ",
+            paste0(unexpected$onset, " [", unexpected$token_freq, "]", collapse = ", "))
+  }
+
+  counts %>%
+    filter(type_freq >= MIN_TYPES_ALL) %>%
+    mutate(
+      onset_type = case_when(n_seg == 1 ~ "singleton",
+                             n_seg == 2 ~ "CC",
+                             n_seg == 3 ~ "CCC",
+                             TRUE       ~ "CCCC+"),
+      zipf_token = log10(token_freq / total * 1e6),
+      zipf_type  = log10(type_freq  / total * 1e6),
+      language   = lang
+    )
+}
+
+report_counts <- function(df, singletons, clusters) {
+  message(sprintf("  Singletons: %d of %d | CC: %d of %d | CCC: %d | CCCC+: %d (attested, >= %d types)",
+                  sum(df$n_seg == 1), length(singletons),
+                  sum(df$n_seg == 2), length(clusters),
+                  sum(df$n_seg == 3), sum(df$n_seg >= 4), MIN_TYPES_LONG))
+}
+
+add_zeros <- function(df, lang, singletons, clusters) {
+  missing <- setdiff(c(singletons, clusters), df$onset)
+  if (length(missing) == 0) return(df)
+  bind_rows(df, tibble(
+    onset      = missing,
+    token_freq = 0,
+    type_freq  = 0L,
+    examples   = "",
+    n_seg      = str_count(missing, " ") + 1L,
+    zipf_token = NA_real_,
+    zipf_type  = NA_real_,
+    language   = lang,
+    onset_type = ifelse(missing %in% singletons, "singleton", "CC")
+  ))
+}
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 1. ENGLISH: SUBTLEX-US + CMU dict
+# ══════════════════════════════════════════════════════════════════════════════
+
+message("=== ENGLISH ===")
+
+subtlex_en <- read_excel(SUBTLEX_EN_PATH) %>%
+  dplyr::select(word = Word, freq = FREQcount) %>%
+  mutate(word = tolower(word)) %>%
+  filter(str_detect(word, "^[a-z]+$"), freq > 0)
+
+total_en <- sum(subtlex_en$freq)   # denominator = all SUBTLEX words (not just matched)
+message(paste("  SUBTLEX-US words:", nrow(subtlex_en)))
+
+if (!file.exists("cmudict.dict")) {
+  download.file(
+    "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+    destfile = "cmudict.dict"
+  )
+}
+
+cmu_raw <- readLines("cmudict.dict")
+cmu_raw <- cmu_raw[!startsWith(cmu_raw, ";;;")]
+cmu_raw <- cmu_raw[!str_detect(cmu_raw, "^[A-Za-z]+\\([0-9]+\\)")]
+
+cmu <- data.frame(
+  word   = tolower(str_extract(cmu_raw, "^[A-Za-z]+")),
+  phones = str_trim(str_remove(cmu_raw, "^[A-Za-z]+\\s+"))
+) %>% filter(!is.na(word), word != "")
+
+CMU_VOWELS <- c("AA","AE","AH","AO","AW","AY","EH","ER","EY","IH","IY","OW","OY","UH","UW")
+
+get_onset_en_cmu <- function(phones_str) {
+  phones    <- str_split(str_trim(phones_str), "\\s+")[[1]]
+  vowel_idx <- which(str_remove(phones, "[012]$") %in% CMU_VOWELS)[1]
+  if (is.na(vowel_idx)) return(NA_character_)   # no vowel
+  if (vowel_idx == 1)   return("")              # vowel-initial
+  paste(str_remove(phones[1:(vowel_idx - 1)], "[012]$"), collapse = " ")
+}
+
+cmu_to_ipa <- c(
+  "P"="p","B"="b","T"="t","D"="d","K"="k","G"="g",
+  "F"="f","V"="v","S"="s","Z"="z",
+  "TH"="θ","DH"="ð","SH"="ʃ","ZH"="ʒ",
+  "CH"="t͡ʃ","JH"="d͡ʒ",
+  "M"="m","N"="n","NG"="ŋ",
+  "R"="r","L"="l","Y"="j","W"="w","HH"="h"   # R -> r not ɹ
+)
+
+convert_cmu_onset <- function(onset_cmu) {
+  if (is.na(onset_cmu)) return(NA_character_)
+  if (onset_cmu == "")  return("")
+  tokens <- str_split(onset_cmu, " ")[[1]]
+  ipa    <- cmu_to_ipa[tokens]
+  if (any(is.na(ipa))) return(NA_character_)
+  paste(ipa, collapse = " ")
+}
+
+cmu <- cmu %>%
+  mutate(onset_cmu = vapply(phones, get_onset_en_cmu, character(1), USE.NAMES = FALSE),
+         onset     = vapply(onset_cmu, convert_cmu_onset, character(1), USE.NAMES = FALSE))
+
+words_en <- subtlex_en %>%
+  inner_join(cmu %>% dplyr::select(word, onset), by = "word")
+
+onset_en <- summarise_onsets(words_en, total_en, "English",
+                             SINGLETON_EN_IPA, TARGET_EN_IPA)
+
+report_counts(onset_en, SINGLETON_EN_IPA, TARGET_EN_IPA)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 2. POLISH: SUBTLEX-PL, rule-based orthography -> IPA
+# ══════════════════════════════════════════════════════════════════════════════
+
+message("\n=== POLISH ===")
+
+subtlex_pl <- read_excel(SUBTLEX_PL_PATH) %>%
+  dplyr::select(word = spelling, freq) %>%
+  mutate(word = tolower(word)) %>%
+  filter(!is.na(freq), freq > 0)
+
+total_pl <- sum(subtlex_pl$freq)   # whole corpus
+message(paste("  SUBTLEX-PL words:", nrow(subtlex_pl)))
+
+PL_VOWEL_LETTERS <- c("a","ą","e","ę","i","o","ó","u","y")
+PL_VOWELS_IPA    <- c("a","ɔ̃","ɛ","ɛ̃","i","o","u","ɨ")
+
+# si/zi/ci/ni: palatal consonant; the i is only a spelling marker before a
+# vowel (sia = ɕ a), but is a real vowel before a consonant (siła = ɕ i w a)
+PL_PALATAL_I <- c("si"="ɕ","zi"="ʑ","ci"="t͡ɕ","ni"="ɲ")
+PL_DIGRAPHS  <- c("sz"="ʂ","rz"="ʐ","cz"="t͡ʂ","ch"="x","dż"="d͡ʐ","dź"="d͡ʑ","dz"="d͡z")
+PL_SINGLE    <- c(
+  "p"="p","b"="b","t"="t","d"="d","k"="k","g"="g",
+  "f"="f","w"="v","s"="s","z"="z",
+  "ś"="ɕ","ź"="ʑ","ż"="ʐ","ć"="t͡ɕ","ń"="ɲ",
+  "c"="t͡s","m"="m","n"="n","r"="r","l"="l",
+  "j"="j","ł"="w","h"="x",
+  "a"="a","ą"="ɔ̃","e"="ɛ","ę"="ɛ̃","i"="i","o"="o","ó"="u","u"="u","y"="ɨ",
+  "q"="?","v"="?","x"="?"            # loan letters: word is dropped
+)
+
+tokenize_polish_ipa <- function(word) {
+  chars <- strsplit(word, "")[[1]]
+  n     <- length(chars)
+  i     <- 1L
+  out   <- character(0)
+  vowel_at <- function(k) k <= n && chars[k] %in% PL_VOWEL_LETTERS
+
+  while (i <= n) {
+    # dzi = d͡ʑ (same i-handling as si/zi/ci/ni)
+    if (i + 2L <= n && paste0(chars[i:(i + 2L)], collapse = "") == "dzi") {
+      out <- c(out, "d͡ʑ")
+      i <- if (vowel_at(i + 3L)) i + 3L else i + 2L
+      next
+    }
+    if (i + 1L <= n) {
+      di <- paste0(chars[i], chars[i + 1L])
+      if (di %in% names(PL_PALATAL_I)) {
+        out <- c(out, PL_PALATAL_I[[di]])
+        i <- if (vowel_at(i + 2L)) i + 2L else i + 1L
+        next
+      }
+      if (di %in% names(PL_DIGRAPHS)) {
+        out <- c(out, PL_DIGRAPHS[[di]])
+        i <- i + 2L
+        next
+      }
+    }
+    ch <- chars[i]
+    # Other consonant + i + vowel: the i is a glide (pies = p j ɛ s, kiedy = k j ɛ ...)
+    if (ch == "i" && i > 1L && vowel_at(i + 1L) &&
+        length(out) > 0 && !(out[length(out)] %in% PL_VOWELS_IPA)) {
+      out <- c(out, "j")
+      i <- i + 1L
+      next
+    }
+    if (ch %in% names(PL_SINGLE)) out <- c(out, PL_SINGLE[[ch]])
+    i <- i + 1L
+  }
+  out
+}
+
+# Voicing assimilation within the onset
+PL_VOICED_OF   <- c("p"="b","t"="d","k"="g","f"="v","s"="z","ʂ"="ʐ","ɕ"="ʑ",
+                    "t͡s"="d͡z","t͡ʂ"="d͡ʐ","t͡ɕ"="d͡ʑ")
+PL_VOICELESS_OF <- setNames(names(PL_VOICED_OF), PL_VOICED_OF)
+PL_VOICELESS_OBS <- c(names(PL_VOICED_OF), "x")
+PL_VOICED_OBS    <- unname(PL_VOICED_OF)
+PL_OBSTRUENTS    <- c(PL_VOICELESS_OBS, PL_VOICED_OBS)
+
+assimilate_pl <- function(seg) {
+  n <- length(seg)
+  if (n < 2) return(seg)
+  # 1. Progressive: w, rz devoice after a voiceless obstruent (kw -> k f, trz -> t ʂ)
+  for (k in 2:n) {
+    if (seg[k] %in% c("v","ʐ") && seg[k - 1] %in% PL_VOICELESS_OBS)
+      seg[k] <- PL_VOICELESS_OF[[seg[k]]]
+  }
+  # 2. Regressive: an obstruent takes the voicing of the following obstruent;
+  #    v and ʐ do not trigger it (zw stays z v, dw stays d v)
+  for (k in (n - 1):1) {
+    nxt <- seg[k + 1]
+    if (!(seg[k] %in% PL_OBSTRUENTS) || !(nxt %in% PL_OBSTRUENTS) || nxt %in% c("v","ʐ")) next
+    if (nxt %in% PL_VOICELESS_OBS && seg[k] %in% PL_VOICED_OBS)
+      seg[k] <- PL_VOICELESS_OF[[seg[k]]]
+    else if (nxt %in% PL_VOICED_OBS && seg[k] %in% names(PL_VOICED_OF))
+      seg[k] <- PL_VOICED_OF[[seg[k]]]
+  }
+  seg
+}
+
+get_onset_pl <- function(word) {
+  word <- str_replace_all(word, "á", "a") %>% str_replace_all("é", "e")
+  word <- str_replace_all(word, "[^a-ząćęłńóśźż]", "")
+  if (nchar(word) == 0) return(NA_character_)
+  toks <- tokenize_polish_ipa(word)
+  v    <- which(toks %in% PL_VOWELS_IPA)[1]
+  if (is.na(v)) return(NA_character_)    # no vowel: w, z, abbreviations
+  if (v == 1)   return("")               # vowel-initial
+  onset <- toks[seq_len(v - 1)]
+  if (any(onset == "?")) return(NA_character_)
+  if (PL_VOICING_ASSIMILATION) onset <- assimilate_pl(onset)
+  paste(onset, collapse = " ")
+}
+
+subtlex_pl <- subtlex_pl %>%
+  mutate(onset = vapply(word, get_onset_pl, character(1), USE.NAMES = FALSE))
+
+onset_pl <- summarise_onsets(subtlex_pl, total_pl, "Polish",
+                             SINGLETON_PL_IPA, TARGET_PL_IPA)
+
+report_counts(onset_pl, SINGLETON_PL_IPA, TARGET_PL_IPA)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 3. SPANISH: SUBTLEX-ESP
+# ══════════════════════════════════════════════════════════════════════════════
+
+message("\n=== SPANISH ===")
+
+subtlex_es <- read_excel(SUBTLEX_ES_PATH) %>%
+  dplyr::select(word = Word, freq = Freq.count) %>%
+  filter(!is.na(freq), freq > 0)
+
+total_es <- sum(subtlex_es$freq)   # whole corpus
+
+subtlex_es <- subtlex_es %>%
+  mutate(word = tolower(word),
+         word = str_replace_all(word, "ñ", "N"),        # keep ñ as its own letter
+         word = str_replace_all(word, "[áàâä]","a"),
+         word = str_replace_all(word, "[éèêë]","e"),
+         word = str_replace_all(word, "[íìîï]","i"),
+         word = str_replace_all(word, "[óòôö]","o"),
+         word = str_replace_all(word, "[úùûü]","u"),
+         word = str_replace_all(word, "[^a-zN]","")) %>%
+  filter(nchar(word) >= 1)
+
+message(paste("  SUBTLEX-ESP words:", nrow(subtlex_es)))
+
+ES_VOWELS <- c("a","e","i","o","u","y")   # y here = vowel; consonantal y is recoded to Y below
+
+es_to_ipa <- c(
+  "p"="p","b"="b","v"="b","t"="t","d"="d","k"="k","c"="k","G"="g","g"="g",
+  "f"="f","s"="s","x"="s","z"=if (SPANISH_SESEO) "s" else "θ",
+  "Z"=if (SPANISH_SESEO) "s" else "θ",
+  "j"="x","J"="x","m"="m","n"="n","N"="ɲ","r"="r","R"="r","l"="l",
+  "L"="ʎ","C"="t͡ʃ","Y"="ʝ","w"="w"
+)
+
+get_onset_es <- function(word) {
+  w <- word
+  w <- str_replace(w, "^h", "")                 # silent h: hora = vowel-initial
+  w <- str_replace_all(w, "ch", "C")            # /t͡ʃ/
+  w <- str_replace_all(w, "ll", "L")            # /ʎ/
+  w <- str_replace_all(w, "rr", "R")
+  w <- str_replace_all(w, "qu(?=[ei])", "k")    # queso
+  w <- str_replace_all(w, "gu(?=[ei])", "G")    # guerra (u silent)
+  w <- str_replace_all(w, "c(?=[ei])", "Z")     # cena
+  w <- str_replace_all(w, "g(?=[ei])", "J")     # gente
+  w <- str_replace_all(w, "y(?=[aeiou])", "Y")  # yo, ya
+
+  chars <- strsplit(w, "")[[1]]
+  v <- which(chars %in% ES_VOWELS)[1]
+  if (is.na(v)) return(NA_character_)           # no vowel
+  if (v == 1)   return("")
+  ipa <- es_to_ipa[chars[seq_len(v - 1)]]
+  if (any(is.na(ipa))) return(NA_character_)
+  paste(ipa, collapse = " ")
+}
+
+subtlex_es <- subtlex_es %>%
+  mutate(onset = vapply(word, get_onset_es, character(1), USE.NAMES = FALSE))
+
+onset_es <- summarise_onsets(subtlex_es, total_es, "Spanish",
+                             SINGLETON_ES_IPA, TARGET_ES_IPA)
+
+report_counts(onset_es, SINGLETON_ES_IPA, TARGET_ES_IPA)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 4. COMBINE: zeros for unattested targets
+# ══════════════════════════════════════════════════════════════════════════════
+
+onset_en <- add_zeros(onset_en, "English", SINGLETON_EN_IPA, TARGET_EN_IPA)
+onset_pl <- add_zeros(onset_pl, "Polish",  SINGLETON_PL_IPA, TARGET_PL_IPA)
+onset_es <- add_zeros(onset_es, "Spanish", SINGLETON_ES_IPA, TARGET_ES_IPA)
+
+all_data <- bind_rows(onset_en, onset_pl, onset_es) %>%
+  dplyr::select(language, onset_type, n_seg, onset, token_freq, type_freq,
+                zipf_token, zipf_type, examples) %>%
+  arrange(language, n_seg, onset)    # singletons, then CC, CCC, CCCC+
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 5. PRINT SUMMARY
+# ══════════════════════════════════════════════════════════════════════════════
+
+for (lang in c("English","Polish","Spanish")) {
+  for (typ in c("singleton","CC","CCC","CCCC+")) {
+    sub <- all_data %>% filter(language == lang, onset_type == typ, token_freq > 0) %>%
+      arrange(desc(token_freq))
+    n_zero <- sum(all_data$language == lang & all_data$onset_type == typ &
+                  all_data$token_freq == 0)
+    if (nrow(sub) == 0 && n_zero == 0) {
+      message(paste0("\n", lang, " ", typ, ": none attested"))
+      next
+    }
+    message(paste0("\n", lang, " ", typ, " (attested only):"))
+    message(sprintf("  %-14s %12s %8s %10s %10s   %s",
+                    "Onset","Tokens","Types","Zipf(tok)","Zipf(typ)","Examples"))
+    message("  ", paste(rep("-", 80), collapse = ""))
+    for (i in seq_len(nrow(sub))) {
+      r <- sub[i, ]
+      message(sprintf("  %-14s %12s %8s %10s %10s   %s",
+                      r$onset,
+                      formatC(r$token_freq, format = "d", big.mark = ","),
+                      formatC(r$type_freq,  format = "d", big.mark = ","),
+                      sprintf("%.3f", r$zipf_token),
+                      sprintf("%.3f", r$zipf_type),
+                      r$examples))
+    }
+    if (n_zero > 0) message(paste0("  (", n_zero, " target ", typ, " onsets with zero frequency)"))
+  }
+}
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# 6. SAVE
+# ══════════════════════════════════════════════════════════════════════════════
+
+write.csv(all_data, "onset_frequencies5.csv", row.names = FALSE, fileEncoding = "UTF-8")
+
+wide <- all_data %>%
+  pivot_wider(
+    id_cols     = c(onset_type, n_seg, onset),
+    names_from  = language,
+    values_from = c(token_freq, type_freq, zipf_token, zipf_type)
+  ) %>%
+  arrange(n_seg, onset)
+write.csv(wide, "onset_frequencies_wide5.csv", row.names = FALSE, fileEncoding = "UTF-8")
+
+# Separate sheet of the 3+ consonant onsets with example words, for vetting
+long_onsets <- all_data %>% filter(n_seg >= 3) %>% arrange(language, n_seg, desc(token_freq))
+
+write_xlsx(list(long = all_data, wide = wide, CCC_plus_check = long_onsets),
+           "onset_frequencies5.xlsx")
+
+message("\nSaved: onset_frequencies4.csv       (long format)")
+message("Saved: onset_frequencies_wide4.csv  (wide format)")
+message("Saved: onset_frequencies4.xlsx      (sheets: long, wide, CCC_plus_check)")
+```
+
+
+
+
+```
+
+Add a new chunk by clicking the *Insert Chunk* button on the toolbar or by pressing *Cmd+Option+I*.
+
+When you save the notebook, an HTML file containing the code and output will be saved alongside it (click the *Preview* button or press *Cmd+Shift+K* to preview the HTML file). 
+
+The preview shows you a rendered HTML copy of the contents of the editor. Consequently, unlike *Knit*, *Preview* does not run any R code chunks. Instead, the output of the chunk when it was last run in the editor is displayed.
+
