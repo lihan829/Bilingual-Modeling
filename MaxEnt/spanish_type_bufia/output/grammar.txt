@@ -1,4 +1,0 @@
-*[+nasal]	(tier=default)	6.909
-*[+strident]	(tier=default)	1.17
-*[-word_boundary][-sonorant]	(tier=default)	7.963
-*[+sonorant][-word_boundary]	(tier=default)	5.875

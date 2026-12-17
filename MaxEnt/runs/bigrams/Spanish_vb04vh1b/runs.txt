@@ -1,0 +1,2 @@
+/Users/hanli/Documents/GitHub/Bilingual-Modeling/MaxEnt/runs/bigrams/Spanish_vb04vh1b
+/Users/hanli/Documents/GitHub/Bilingual-Modeling/MaxEnt/runs/bigrams/Spanish_dibnlyzl

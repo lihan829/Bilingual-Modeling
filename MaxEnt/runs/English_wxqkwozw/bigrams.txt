@@ -1,6 +1,0 @@
-*[+voice][+consonantal,-lateral]	(tier=default)
-*[-continuant][+consonantal,-lateral]	(tier=default)
-*[+continuant,+voice][-dorsal]	(tier=default)
-*[-coronal][+consonantal,-lateral]	(tier=default)
-*[-word_boundary][-sonorant,+voice]	(tier=default)
-*[-strident][+consonantal]	(tier=default)

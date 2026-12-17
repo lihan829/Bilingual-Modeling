@@ -1,6 +1,0 @@
-*[+voice][+consonantal,-lateral]	(tier=default)	4.382590919367013
-*[-continuant][+consonantal,-lateral]	(tier=default)	4.988646811277867
-*[+continuant,+voice][-dorsal]	(tier=default)	5.318197793817631
-*[-coronal][+consonantal,-lateral]	(tier=default)	5.382021505927437
-*[-word_boundary][-sonorant,+voice]	(tier=default)	5.592783299955317
-*[-strident][+consonantal]	(tier=default)	5.19431011965167

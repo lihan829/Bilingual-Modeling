@@ -1,4 +1,0 @@
-[+nasal]
-[+strident]
-[][-sonorant]
-[+sonorant][]

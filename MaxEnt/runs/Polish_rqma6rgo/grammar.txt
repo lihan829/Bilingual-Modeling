@@ -1,2 +1,0 @@
-*[+nasal,+dorsal]	(tier=default)	7.619779580905568
-*[+consonantal,-continuant,-anterior]	(tier=default)	7.619779580905568
