@@ -1,0 +1,19 @@
+{
+  "settings": {
+    "width": 2,
+    "features": 2,
+    "limit": 100,
+    "inputs": {
+      "English features_maxent.csv": "ae7ae5c31863c6cfaf7a773bb030a87dc52ec1162491b8b0e947dfc35d3ed366",
+      "English_freq.txt": "d82e19048ad56ac9918ea838f698b74a5e91671d52fd312dcf837914d7fed7b5",
+      "uclapl.jar": "e56251f482403d409e25404f922ce89429402c11b363f9a954620f59ce2e887f"
+    }
+  },
+  "grammar": "72897a607bbe51c3908ecb81256d9dde15f85ee48a8e72945f1ed8a75b321bf5",
+  "resources": {
+    "tiers.txt": "084466a917f408a542265561fa443369ef94721bc474badc06f3808ef7e1dd29",
+    "segments.txt": "8434f6f4bdfdcd04ec7d65ce2c19f90e29b9ff632416026c5a3d21d2dad2f737",
+    "classes.txt": "b15350340ee01efcf7b8121b9400162ae09fc293b837b83dfb5bb208d659b723"
+  },
+  "run": "MaxEnt/runs/English_672o47cd"
+}

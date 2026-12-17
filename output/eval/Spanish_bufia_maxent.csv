@@ -1,0 +1,19 @@
+ipa,ascii,weighted_penalty,violated_constraints,constraints
+b n,b n,7.972322133238908,1,*[-word_boundary][-approximant] x1
+f l,f l,0.0,0,
+f n,f n,7.972322133238908,1,*[-word_boundary][-approximant] x1
+f r,f r,0.0,0,
+k l,k l,0.0,0,
+k n,k n,7.972322133238908,1,*[-word_boundary][-approximant] x1
+k r,k r,0.0,0,
+p l,p l,0.0,0,
+p n,p n,7.972322133238908,1,*[-word_boundary][-approximant] x1
+p r,p r,0.0,0,
+s k,s k,26.882742265264607,5,"*[-word_boundary][-approximant] x1;*[-word_boundary][-coronal] x1;*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+s l,s l,12.756192711716876,3,"*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+s m,s m,26.882742265264607,5,"*[-word_boundary][-approximant] x1;*[-word_boundary][-coronal] x1;*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+s n,s n,20.728514844955782,4,"*[-word_boundary][-approximant] x1;*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+s p,s p,26.882742265264607,5,"*[-word_boundary][-approximant] x1;*[-word_boundary][-coronal] x1;*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+s t,s t,20.728514844955782,4,"*[-word_boundary][-approximant] x1;*[+coronal][-trill] x1;*[-distributed][-word_boundary] x1;*[+delayed_release,-labiodental][-word_boundary] x1"
+t n,t n,13.34630506167208,2,*[-word_boundary][-approximant] x1;*[+coronal][-trill] x1
+t r,t r,0.0,0,

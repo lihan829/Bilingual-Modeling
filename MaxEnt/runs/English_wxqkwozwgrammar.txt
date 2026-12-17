@@ -1,0 +1,6 @@
+*[+voice][+consonantal,-lateral]	(tier=default)	4.383
+*[-continuant][+consonantal,-lateral]	(tier=default)	4.989
+*[+continuant,+voice][-dorsal]	(tier=default)	5.318
+*[-coronal][+consonantal,-lateral]	(tier=default)	5.382
+*[-word_boundary][-sonorant,+voice]	(tier=default)	5.593
+*[-strident][+consonantal]	(tier=default)	5.194

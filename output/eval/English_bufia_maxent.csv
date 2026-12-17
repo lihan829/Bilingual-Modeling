@@ -1,0 +1,32 @@
+ipa,ascii,weighted_penalty,violated_constraints,constraints
+b g,b g,18.684973179474056,4,"*[-word_boundary][-sonorant,+voice] x1;*[+voice][-approximant] x1;*[-continuant][-continuant] x1;*[-coronal][-approximant] x1"
+b n,b n,13.177566153119711,3,*[+voice][-approximant] x1;*[-continuant][-continuant] x1;*[-coronal][-approximant] x1
+d ɹ,d r,0.0,0,
+f l,f l,0.0,0,
+f n,f n,5.65572163586369,1,*[-coronal][-approximant] x1
+f ɹ,f r,0.0,0,
+g b,g b,18.684973179474056,4,"*[-word_boundary][-sonorant,+voice] x1;*[+voice][-approximant] x1;*[-continuant][-continuant] x1;*[-coronal][-approximant] x1"
+g v,g v,18.777130981504644,4,"*[-word_boundary][-sonorant,+voice] x1;*[+voice][-approximant] x1;*[-continuant][+labiodental] x1;*[-coronal][-approximant] x1"
+k l,k l,0.0,0,
+k n,k n,7.959054151392715,2,*[-continuant][-continuant] x1;*[-coronal][-approximant] x1
+k ɹ,k r,0.0,0,
+k tʃ,k tS,12.784505559786894,3,"*[-word_boundary][+consonantal,+distributed] x1;*[-continuant][-continuant] x1;*[-coronal][-approximant] x1"
+l n,l n,20.88747925598177,5,*[+voice][-approximant] x1;*[+sonorant][+consonantal] x1;*[+sonorant][-dorsal] x1;*[-strident][-continuant] x1;*[+approximant][-word_boundary] x1
+m l,m l,5.483488797195676,2,*[+sonorant][+consonantal] x1;*[+sonorant][-dorsal] x1
+p l,p l,0.0,0,
+p n,p n,7.959054151392715,2,*[-continuant][-continuant] x1;*[-coronal][-approximant] x1
+p ɹ,p r,0.0,0,
+p s,p s,5.65572163586369,1,*[-coronal][-approximant] x1
+p t,p t,7.959054151392715,2,*[-continuant][-continuant] x1;*[-coronal][-approximant] x1
+p tʃ,p tS,12.784505559786894,3,"*[-word_boundary][+consonantal,+distributed] x1;*[-continuant][-continuant] x1;*[-coronal][-approximant] x1"
+s k,s k,0.0,0,
+s l,s l,0.0,0,
+s m,s m,0.0,0,
+s n,s n,0.0,0,
+s p,s p,0.0,0,
+s t,s t,0.0,0,
+t n,t n,7.272075748640008,2,*[-continuant][-continuant] x1;*[-strident][-continuant] x1
+t ɹ,t r,0.0,0,
+v n,v n,14.647000026883244,3,"*[+voice][-approximant] x1;*[-coronal][-approximant] x1;*[+voice,+labiodental][+consonantal] x1"
+w p,w p,28.282035234003928,7,"*[+voice][-approximant] x1;*[-coronal][-approximant] x1;*[+sonorant][+consonantal] x1;*[+sonorant][-dorsal] x1;*[+sonorant][+labial] x1;*[+approximant][-word_boundary] x1;*[+continuant,+voice][+labial] x1"
+z d,z d,10.725919028081341,2,"*[-word_boundary][-sonorant,+voice] x1;*[+voice][-approximant] x1"

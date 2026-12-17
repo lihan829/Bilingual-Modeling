@@ -1,0 +1,26 @@
+ipa,ascii,violated_constraints,accepted,constraints
+b g,b g,0,True,
+b n,b n,0,True,
+d r,d r,0,True,
+f l,f l,0,True,
+f r,f r,0,True,
+g b,g b,0,True,
+g v,g v,0,True,
+k l,k l,0,True,
+k n,k n,0,True,
+k tʂ,k cz,1,False,"[-voice,+dorsal][-continuant,-anterior]"
+l n,l n,0,True,
+m l,m l,0,True,
+p l,p l,0,True,
+p n,p n,0,True,
+p r,p r,0,True,
+p s,p s,0,True,
+p t,p t,0,True,
+p tʂ,p cz,1,False,"[-dorsal,-delayedrelease][-continuant,-anterior]"
+s t,s t,0,True,
+t r,t r,0,True,
+v n,v n,0,True,
+w p,w p,0,True,
+z d,z d,0,True,
+p tʃ,p tS,1,False,"[-dorsal,-delayedrelease][-continuant,-anterior]"
+k tʃ,k tS,1,False,"[-voice,+dorsal][-continuant,-anterior]"

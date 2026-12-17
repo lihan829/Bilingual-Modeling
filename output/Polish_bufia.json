@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "width": 2,
+    "features": 2,
+    "limit": 100,
+    "inputs": {
+      "Polish features_bufia.csv": "2946041aaaf926246156a689068ca652763d1a79e931a369e096810c5b85f8af",
+      "Polish_type.txt": "f1963fa350a9fb035ad950aae233b779b87f77ccbb170d7e0e776683972f8671",
+      "bufia": "7c6435369a6ce83d4ebcd73b4a101b0955a547c1aec5c26e161739c591929e8a"
+    }
+  },
+  "grammar": "501969c1eeedf89b19f5f12f3d406fa87f9fe5d184d0f1805705fafbd3190495",
+  "resources": {},
+  "run": null
+}

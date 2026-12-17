@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "width": 2,
+    "features": 2,
+    "limit": 100,
+    "inputs": {
+      "English features_bufia.csv": "29db049095db964deb56a0f34f09a4f6aff915d02f9a7223929d61f59d59bd8b",
+      "English_type.txt": "25aa72ad17f1373e777c9527145d740e36985974f9033acb85395404ed83d84f",
+      "bufia": "7c6435369a6ce83d4ebcd73b4a101b0955a547c1aec5c26e161739c591929e8a"
+    }
+  },
+  "grammar": "24d9f94fbebf6d293374a87fb372e59cbdd441c64b8086f5463f1f2af7bb5b75",
+  "resources": {},
+  "run": null
+}

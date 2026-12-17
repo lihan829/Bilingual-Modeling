@@ -1,0 +1,2 @@
+*[+tap]	(tier=default)	5.850494285996658
+*[-high]	(tier=default)	5.850494285996658

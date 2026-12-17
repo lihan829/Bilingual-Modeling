@@ -1,0 +1,19 @@
+ e{
+  "settings": {
+    "width": 2,
+    "features": 2,
+    "limit": 100,
+    "inputs": {
+      "Spanish features_maxent.csv": "e09e9fea8488e3501dc3f9170887fef3cb4ba40eab30ba8177135980abba650d",
+      "Spanish_freq.txt": "e54a1dba8e7e80636e828230c9de6483d575593f21a261e6c26f817dee181170",
+      "uclapl.jar": "e56251f482403d409e25404f922ce89429402c11b363f9a954620f59ce2e887f"
+    }
+  },
+  "grammar": "bbc0f02e055b7c92d04e00e9cf0cb6a77512ebb13072d7e6fb05d9e64c353148",
+  "resources": {
+    "tiers.txt": "084466a917f408a542265561fa443369ef94721bc474badc06f3808ef7e1dd29",
+    "segments.txt": "d1958505a1e81e9ac78b5cc6374c38e7a86248b3595c40b773f1210dd0f98540",
+    "classes.txt": "0b8e90d4e4e7f4fb34653c8a3b3b6018191536000aa42f47f61591f795d53eb9"
+  },
+  "run": "MaxEnt/runs/Spanish_3ztaogzm"
+}

@@ -1,0 +1,10 @@
+*[+tap]	(tier=default)	6.792531357109873
+*[-consonantal,-round]	(tier=default)	6.233354314600085
+*[-word_boundary][-approximant]	(tier=default)	7.972322133238908
+*[-word_boundary][-coronal]	(tier=default)	6.154227420308822
+*[+coronal][-trill]	(tier=default)	5.373982928433171
+*[+sonorant][-word_boundary]	(tier=default)	5.692778413742458
+*[-distributed][-word_boundary]	(tier=default)	1.7420404402974543
+*[+tense][-word_boundary]	(tier=default)	1.606171173990826
+*[+word_boundary][+word_boundary]	(tier=default)	0.0000010
+*[+delayed_release,-labiodental][-word_boundary]	(tier=default)	5.64016934298625

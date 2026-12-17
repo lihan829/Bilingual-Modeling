@@ -1,0 +1,19 @@
+ipa,ascii,violated_constraints,accepted,constraints
+b n,b n,1,False,[-word_boundary][-approximant]
+f l,f l,0,True,
+f n,f n,1,False,[-word_boundary][-approximant]
+f r,f r,0,True,
+k l,k l,0,True,
+k n,k n,1,False,[-word_boundary][-approximant]
+k r,k r,0,True,
+p l,p l,0,True,
+p n,p n,1,False,[-word_boundary][-approximant]
+p r,p r,0,True,
+s k,s k,5,False,"[-word_boundary][-approximant];[-word_boundary][-coronal];[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+s l,s l,3,False,"[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+s m,s m,5,False,"[-word_boundary][-approximant];[-word_boundary][-coronal];[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+s n,s n,4,False,"[-word_boundary][-approximant];[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+s p,s p,5,False,"[-word_boundary][-approximant];[-word_boundary][-coronal];[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+s t,s t,4,False,"[-word_boundary][-approximant];[+coronal][-trill];[-distributed][-word_boundary];[-labiodental,+delayedrelease][-word_boundary]"
+t n,t n,2,False,[-word_boundary][-approximant];[+coronal][-trill]
+t r,t r,0,True,

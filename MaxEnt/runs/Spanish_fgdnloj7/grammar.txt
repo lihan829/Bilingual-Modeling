@@ -1,0 +1,2 @@
+*[-nasal,+tense]	(tier=default)	3.7774077465006504
+*[+continuant,-trill,+voice,-lateral]	(tier=default)	5.186770955295763

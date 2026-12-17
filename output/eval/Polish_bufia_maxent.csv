@@ -1,0 +1,26 @@
+ipa,ascii,weighted_penalty,violated_constraints,constraints
+b g,b g,0.0,0,
+b n,b n,0.0,0,
+d r,d r,0.0,0,
+f l,f l,0.0,0,
+f r,f r,0.0,0,
+g b,g b,0.0,0,
+g v,g v,0.0,0,
+k l,k l,0.0,0,
+k n,k n,0.0,0,
+k tʂ,k cz,5.221438060564427,1,"*[-voice,+dorsal][-continuant,-anterior] x1"
+l n,l n,0.0,0,
+m l,m l,0.0,0,
+p l,p l,0.0,0,
+p n,p n,0.0,0,
+p r,p r,0.0,0,
+p s,p s,0.0,0,
+p t,p t,0.0,0,
+p tʂ,p cz,5.2288544981754415,1,"*[-delayed_release,-dorsal][-continuant,-anterior] x1"
+s t,s t,0.0,0,
+t r,t r,0.0,0,
+v n,v n,0.0,0,
+w p,w p,0.0,0,
+z d,z d,0.0,0,
+p tʃ,p tS,5.2288544981754415,1,"*[-delayed_release,-dorsal][-continuant,-anterior] x1"
+k tʃ,k tS,5.221438060564427,1,"*[-voice,+dorsal][-continuant,-anterior] x1"

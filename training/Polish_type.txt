@@ -1,0 +1,685 @@
+b
+d
+dz
+dzh
+dzi
+f
+g
+j
+k
+l
+m
+n
+p
+r
+s
+t
+ts
+ci
+cz
+v
+w
+x
+z
+si
+ni
+sz
+zh
+zi
+b b
+b d
+b dzi
+b j
+b l
+b m
+b r
+b w
+b z
+b ni
+b zh
+b zi
+d b
+d d
+d g
+d j
+d l
+d m
+d n
+d r
+d v
+d w
+d z
+d ni
+d zh
+dz b
+dz d
+dz l
+dz v
+dzh dzh
+dzh g
+dzh v
+dzi g
+dzi v
+f f
+f j
+f k
+f l
+f p
+f r
+f s
+f t
+f ts
+f ci
+f cz
+f x
+f si
+f sz
+g b
+g d
+g dz
+g dzh
+g dzi
+g g
+g j
+g l
+g m
+g n
+g r
+g v
+g w
+g z
+g ni
+g zh
+g zi
+j d
+j g
+j j
+j p
+j s
+j t
+j cz
+j x
+j z
+k f
+k j
+k l
+k m
+k n
+k p
+k r
+k s
+k t
+k ci
+k w
+k x
+k si
+k ni
+k sz
+l d
+l j
+l l
+l n
+l s
+l v
+l x
+l z
+l zh
+m b
+m j
+m k
+m l
+m m
+m n
+m p
+m r
+m s
+m t
+m ts
+m ci
+m cz
+m v
+m w
+m x
+m ni
+m sz
+m zh
+n b
+n d
+n g
+n j
+n k
+n l
+n m
+n n
+n p
+n r
+n s
+n t
+n ts
+n ci
+n v
+n x
+n ni
+p f
+p j
+p k
+p l
+p m
+p n
+p p
+p r
+p s
+p t
+p ts
+p ci
+p w
+p x
+p si
+p ni
+p sz
+r dz
+r f
+r j
+r k
+r p
+r t
+r ts
+r v
+r x
+r zh
+s f
+s j
+s k
+s l
+s m
+s n
+s p
+s r
+s s
+s t
+s ts
+s ci
+s cz
+s w
+s x
+s si
+s ni
+s sz
+t f
+t j
+t k
+t l
+t m
+t n
+t p
+t r
+t s
+t t
+t ts
+t ci
+t w
+t x
+t si
+t ni
+t sz
+ts f
+ts j
+ts l
+ts m
+ts n
+ts p
+ts r
+ts s
+ts t
+ts ci
+ts w
+ts si
+ci f
+ci j
+ci m
+ci p
+cz f
+cz k
+cz l
+cz m
+cz n
+cz s
+cz t
+cz ts
+cz ci
+cz cz
+cz v
+cz w
+cz x
+cz ni
+v b
+v d
+v dzi
+v g
+v j
+v l
+v m
+v n
+v r
+v v
+v w
+v z
+v ni
+v zh
+v zi
+w b
+w g
+w k
+w z
+w zh
+x b
+x dzi
+x f
+x j
+x l
+x m
+x r
+x t
+x ts
+x ci
+x w
+x x
+x si
+x sz
+z b
+z d
+z dzi
+z g
+z j
+z l
+z m
+z n
+z r
+z v
+z w
+z z
+z ni
+z zh
+z zi
+si f
+si j
+si l
+si m
+si p
+si r
+si ci
+si w
+si ni
+ni j
+sz f
+sz k
+sz l
+sz m
+sz n
+sz p
+sz r
+sz t
+sz ts
+sz cz
+sz w
+zh b
+zh d
+zh l
+zh m
+zh n
+zh r
+zh v
+zh w
+zh ni
+zi dzi
+zi l
+zi r
+b r j
+b r n
+b r v
+b r ni
+b z d
+b z r
+b zh d
+b zh m
+b zi dzi
+d r g
+d r j
+d r cz
+d r v
+d r zh
+d v j
+d z r
+d zh v
+dz g n
+dz v j
+dzh v j
+dzi g n
+dzi g ni
+dzi v j
+f k l
+f k r
+f k t
+f k w
+f p j
+f p l
+f p r
+f p w
+f p sz
+f r j
+f s k
+f s l
+f s p
+f s r
+f s s
+f s t
+f s ci
+f s w
+f s x
+f t r
+f t w
+f x r
+f x w
+f si l
+f si r
+f si ci
+f sz s
+f sz cz
+g d b
+g r d
+g r j
+g v j
+g zh m
+j s t
+k f j
+k l j
+k l n
+k l ni
+k m j
+k p j
+k p s
+k r g
+k r j
+k r n
+k r p
+k r t
+k r ci
+k r v
+k s t
+k x f
+k x m
+k x r
+k sz t
+l v j
+l si ni
+m d l
+m d w
+m dz b
+m dz d
+m dz g
+m g j
+m g l
+m g w
+m g ni
+m k n
+m k ni
+m l l
+m l si
+m r s
+m s k
+m s ci
+m ts f
+m ts k
+m ts l
+m ts m
+m ts n
+m ts r
+m ts t
+m ts ts
+m w v
+m si l
+m si ci
+m sz cz
+n dz n
+n g d
+p f j
+p f l
+p j j
+p l j
+p l ci
+p l v
+p r j
+p r ts
+p r v
+p t sz
+p w ci
+p x l
+p x n
+p x w
+p x ni
+p sz f
+p sz j
+p sz p
+p sz t
+p sz ci
+p sz cz
+p sz x
+p sz ni
+r r r
+r cz n
+r cz ni
+r v j
+r zh n
+r zh ni
+s f j
+s f l
+s f r
+s k f
+s k j
+s k l
+s k n
+s k r
+s k s
+s k w
+s k sz
+s m j
+s m r
+s m s
+s p j
+s p k
+s p l
+s p r
+s p s
+s p w
+s p x
+s p sz
+s s t
+s t f
+s t j
+s t k
+s t l
+s t r
+s t w
+s t x
+s t sz
+s ts j
+s ts r
+s x f
+s x j
+s x l
+s x m
+s x n
+s x p
+s x r
+s x w
+s x ni
+s x sz
+t f j
+t k f
+t k j
+t k l
+t k n
+t k ni
+t p j
+t p l
+t r j
+t r v
+t s s
+t x j
+t x n
+t x r
+t x ni
+t sz m
+t sz ci
+t sz si
+ts f j
+ts k l
+ts l j
+ts r j
+ts t x
+ts sz w
+ci f j
+ci j j
+cz r n
+cz s t
+v b j
+v b r
+v d m
+v d r
+v d w
+v g j
+v g l
+v g r
+v g w
+v g ni
+v m j
+v v j
+v z b
+v z d
+v z g
+v z l
+v z m
+v z n
+v z r
+v z v
+v z ni
+x f j
+x m j
+x t n
+x w p
+x sz t
+x sz ci
+x sz cz
+z b dz
+z b dzi
+z b j
+z b l
+z b r
+z b w
+z b zh
+z b zi
+z d j
+z d m
+z d r
+z d v
+z d w
+z d zh
+z dz v
+z g j
+z g l
+z g n
+z g r
+z g v
+z g w
+z g ni
+z g zh
+z m j
+z m r
+z m cz
+z m ni
+z n j
+z n ts
+z n v
+z v j
+z v l
+z v r
+z v w
+si f j
+si m j
+si p j
+sz f j
+sz k f
+sz k j
+sz k l
+sz k r
+sz k w
+sz n s
+sz p j
+sz p r
+sz t r
+sz ts r
+sz cz f
+zh d n
+b r v j
+b zh m j
+d r g n
+d r g ni
+d r v j
+d zh v j
+f k r ci
+f s k sz
+f s p j
+f s t r
+f s t sz
+g n l j
+g n t x
+g zh b j
+g zh m j
+k l s k
+k r v j
+k t w r
+m dz d r
+m dz g l
+m dz g r
+m s k j
+m ts k x
+m ts k ni
+m ts p x
+m ts ts l
+m ts ts r
+p r t k
+p r v d
+p r w b
+p s t r
+p sz v dzi
+s k f j
+s k r ts
+s k r ci
+s k r v
+s p r v
+s p sz t
+s s s k
+s t f j
+s x r d
+t k f j
+t s k ni
+t sz m j
+t sz p j
+cz w v j
+v n t sz
+v z b j
+v z b r
+v z d r
+v z d w
+v z g l
+v z m j
+z b d n
+z d j ci
+z m k ni
+zi dzi b w
+f s t p n
+f sz s t k
+m ts l n t
+v z g l d
+f s t r t n
+f sz t s t k

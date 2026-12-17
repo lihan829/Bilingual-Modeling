@@ -1,0 +1,79 @@
+b
+d
+dZ
+f
+g
+h
+j
+k
+l
+m
+n
+p
+r
+s
+t
+tS
+v
+w
+z
+zth
+sh
+Z
+th
+b j
+b l
+b r
+b w
+d j
+d r
+d w
+f j
+f l
+f r
+g j
+g l
+g r
+g w
+h j
+h w
+k j
+k l
+k r
+k w
+m j
+n j
+p j
+p l
+p r
+p w
+s f
+s k
+s l
+s m
+s n
+s p
+s t
+s w
+t j
+t r
+t s
+t w
+v j
+z l
+sh l
+sh m
+sh n
+sh r
+sh t
+sh w
+th r
+th w
+s k j
+s k l
+s k r
+s k w
+s p j
+s p l
+s p r
+s t r
