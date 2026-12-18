@@ -1,26 +1,26 @@
-ipa,ascii
-b g,b g
-b n,b n
-d r,d r
-f l,f l
-f r,f r
-g b,g b
-g v,g v
-k l,k l
-k n,k n
-k tʂ,k cz
-l n,l n
-m l,m l
-p l,p l
-p n,p n
-p r,p r
-p s,p s
-p t,p t
-p tʂ,p cz
-s t,s t
-t r,t r
-v n,v n
-w p,w p
-z d,z d
-p tʃ,p tS
-k tʃ,k tS
+ipa	ascii
+b g	b g
+b n	b n
+d r	d r
+f l	f l
+f r	f r
+g b	g b
+g v	g v
+k l	k l
+k n	k n
+k tʂ	k cz
+l n	l n
+m l	m l
+p l	p l
+p n	p n
+p r	p r
+p s	p s
+p t	p t
+p tʂ	p cz
+s t	s t
+t r	t r
+v n	v n
+w p	w p
+z d	z d
+p tʃ	p tS
+k tʃ	k tS

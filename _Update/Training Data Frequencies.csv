@@ -1,4 +1,4 @@
-﻿language,onset_type,n_seg,onset,token_freq,type_freq,examples
+language,onset_type,n_seg,onset,token_freq,type_freq,examples
 English,singleton,1,b,1709593,2256,"be, but, back"
 English,singleton,1,d,1712322,2749,"don, do, did"
 English,singleton,1,d͡ʒ,489505,695,"just, job, jack"
@@ -776,11 +776,8 @@ Spanish,singleton,1,r,597243,7569,"realmente, razon, realidad"
 Spanish,singleton,1,s,3181405,6743,"se, si, si"
 Spanish,singleton,1,t,2048204,2561,"te, tu, todo"
 Spanish,singleton,1,t͡ʃ,89132,555,"chica, chicos, chico"
-Spanish,singleton,1,w,3275,18,"washington, web, watson"
 Spanish,singleton,1,x,244726,992,"gente, genial, juntos"
-Spanish,singleton,1,ɲ,39,5,"Nu, NoNa, Nam"
-Spanish,singleton,1,ʎ,205226,452,"llama, llegar, llamar"
-Spanish,singleton,1,ʝ,311148,83,"yo, ya, york"
+Spanish,singleton,1,ʝ,516374,535,"yo, ya, york"
 Spanish,CC,2,b l,14472,113,"blanco, blanca, blancos"
 Spanish,CC,2,b r,32713,279,"broma, bromeando, brillante"
 Spanish,CC,2,d r,13662,97,"drogas, droga, dra"
